@@ -750,6 +750,48 @@ uri = "file://artifacts/twentythree/src/assets/warmer-balaclava-black.png"
 type = "image"
 title = "black balaclava warmer"
 
+[[generated]]
+id = "4xH8J3tG6g_TN1MvzhAgC"
+uri = "file://artifacts/twentythree/src/assets/ladies-blazer-ivory-coord.png"
+type = "image"
+title = "ivory blazer coord set"
+
+[[generated]]
+id = "KG5cVLHsAVYMjS041Si_c"
+uri = "file://artifacts/twentythree/src/assets/ladies-emerald-wrap-dress.png"
+type = "image"
+title = "emerald wrap dress"
+
+[[generated]]
+id = "ZxQMLpCN3p3f4d6O9_XFt"
+uri = "file://artifacts/twentythree/src/assets/ladies-corset-crop-palazzo.png"
+type = "image"
+title = "corset crop palazzo set"
+
+[[generated]]
+id = "1xRRARIlTLs-JzYHp1SST"
+uri = "file://artifacts/twentythree/src/assets/ladies-gold-satin-slip.png"
+type = "image"
+title = "gold satin slip dress"
+
+[[generated]]
+id = "KJ8GpfYFEOpwPyMgBtqI5"
+uri = "file://artifacts/twentythree/src/assets/ladies-plum-blazer-suit.png"
+type = "image"
+title = "plum blazer suit"
+
+[[generated]]
+id = "HyYLX6wkv69eJ594pqMzB"
+uri = "file://artifacts/twentythree/src/assets/ladies-rust-pleated-coord.png"
+type = "image"
+title = "rust pleated coord"
+
+[[generated]]
+id = "g6-Q6CvPetB7X_j22cCsP"
+uri = "file://artifacts/twentythree/src/assets/ladies-white-biker-set.png"
+type = "image"
+title = "white biker jacket set"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"

@@ -1,239 +1,268 @@
 import { useState } from "react";
 
-import africanKente from "@/assets/african-kente.png";
-import africanAnkara from "@/assets/african-ankara.png";
-import africanBogolan from "@/assets/african-bogolan.png";
-import africanMaasai from "@/assets/african-maasai.png";
-import setDragon from "@/assets/set-dragon.png";
-import setTech from "@/assets/set-tech.png";
-import setBurgundy from "@/assets/set-burgundy.png";
-import setColorblock from "@/assets/set-colorblock.png";
-import setDenimDecon from "@/assets/set-denim-decon.png";
-import safariKhaki from "@/assets/safari-khaki.png";
-import safariOlive from "@/assets/safari-olive.png";
-import safariTobacco from "@/assets/safari-tobacco.png";
-import safariTan from "@/assets/safari-tan.png";
-import safariMilitary from "@/assets/safari-military.png";
-import designHoodieBlack from "@/assets/design-hoodie-black.png";
-import designHoodieCream from "@/assets/design-hoodie-cream.png";
-import designJacketBlack from "@/assets/design-jacket-black.png";
-import designCrewneckGrey from "@/assets/design-crewneck-grey.png";
-import bagRustBarrel from "@/assets/bag-rust-barrel.png";
-import bagCognacMessenger from "@/assets/bag-cognac-messenger.png";
+// ── 7 AI-Generated brand-new designs ──────────────────────────────────────────
+import ladiesBlazerIvory from "@/assets/ladies-blazer-ivory-coord.png";
+import ladiesEmeraldDress from "@/assets/ladies-emerald-wrap-dress.png";
+import ladiesCorsetPalazzo from "@/assets/ladies-corset-crop-palazzo.png";
+import ladiesGoldSlip from "@/assets/ladies-gold-satin-slip.png";
+import ladiesPlumSuit from "@/assets/ladies-plum-blazer-suit.png";
+import ladiesRustCoord from "@/assets/ladies-rust-pleated-coord.png";
+import ladiesWhiteBiker from "@/assets/ladies-white-biker-set.png";
+
+// ── 5 Unused g-string assets (never in catalog) ───────────────────────────────
+import gstringBlack from "@/assets/gstring-black-23.png";
+import gstringBurgundy from "@/assets/gstring-burgundy-23.png";
+import gstringGreen from "@/assets/gstring-green-23.png";
+import gstringNude from "@/assets/gstring-nude-23.png";
+import gstringWhite from "@/assets/gstring-white-23.png";
+
+// ── 5 Unused tee colorways (never in catalog) ─────────────────────────────────
+import teeLavender from "@/assets/tee-lavender.png";
+import teeForestGreen from "@/assets/tee-forest-green.png";
+import teeNavy from "@/assets/tee-navy.png";
+import teeBlack23 from "@/assets/tee-black-23.png";
+import teeTieDye from "@/assets/tee-tiedye-cream.png";
+
+// ── 3 Unused product images ───────────────────────────────────────────────────
+import product1 from "@/assets/product-1.png";
+import product2 from "@/assets/product-2.png";
+import product3 from "@/assets/product-3.png";
+
+type FilterKey = "all" | "ai-exclusive" | "intimates" | "tees" | "lifestyle";
 
 const NEW_DESIGNS = [
+  // ── AI-Generated Exclusive (7) ──────────────────────────────────────────────
   {
     id: 1,
-    name: "Kente Power Blazer Set",
-    price: "$595",
-    tag: "CULTURAL HERITAGE",
-    badge: "NEW",
-    img: africanKente,
-    desc: "Gold-woven Kente precision cut into a structured blazer and wide-leg trouser. Authority dressed in culture.",
+    name: "Ivory Power Blazer Coord",
+    price: "$620",
+    tag: "AI EXCLUSIVE · READY-TO-WEAR",
+    badge: "EXCLUSIVE",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesBlazerIvory,
+    desc: "Ivory structured blazer and matching wide-leg trouser. Tailored authority — built for the woman who runs the room.",
   },
   {
     id: 2,
-    name: "Ankara Statement Coord",
-    price: "$555",
-    tag: "WAX PRINT EXCLUSIVE",
-    badge: "NEW",
-    img: africanAnkara,
-    desc: "Bold African wax print reborn as a coordinated power set. Pattern that speaks before you do.",
+    name: "Emerald Wrap Dress",
+    price: "$480",
+    tag: "AI EXCLUSIVE · DRESS",
+    badge: "EXCLUSIVE",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesEmeraldDress,
+    desc: "Deep emerald satin wrap midi. One silhouette. Unforgettable entry.",
   },
   {
     id: 3,
-    name: "Bogolan Earth Wrap",
-    price: "$510",
-    tag: "MUD CLOTH SERIES",
-    badge: "NEW",
-    img: africanBogolan,
-    desc: "Authentic Bogolan mud cloth reimagined as a draped wrap silhouette. Earthy, rare, impossible to replicate.",
+    name: "Corset Crop Palazzo Set",
+    price: "$545",
+    tag: "AI EXCLUSIVE · COORD",
+    badge: "EXCLUSIVE",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesCorsetPalazzo,
+    desc: "Black structured corset top meets cream palazzo trouser. Contrast by design. Power by nature.",
   },
   {
     id: 4,
-    name: "Maasai Edge Skirt Set",
-    price: "$525",
-    tag: "WARRIOR PLAID",
-    badge: "NEW",
-    img: africanMaasai,
-    desc: "Maasai shuka plaid deconstructed into a high-low skirt and structured crop. Heritage on your own terms.",
+    name: "Gold Satin Slip Dress",
+    price: "$465",
+    tag: "AI EXCLUSIVE · DRESS",
+    badge: "EXCLUSIVE",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesGoldSlip,
+    desc: "Champagne gold bias-cut slip. The kind of dress that needs no explanation.",
   },
   {
     id: 5,
-    name: "Dragon Scale Moto Jacket",
-    price: "$680",
-    tag: "STATEMENT PIECE",
+    name: "Plum Blazer Suit",
+    price: "$590",
+    tag: "AI EXCLUSIVE · SUIT",
     badge: "RARE",
-    img: setDragon,
-    desc: "Iridescent dragon-scale print moto jacket. One piece, full look. Not for the faint of presence.",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesPlumSuit,
+    desc: "Plum structured blazer and wide-leg trouser luxury suit. Commanding. Precise. Unmistakably 23.",
   },
   {
     id: 6,
-    name: "Tech Bodycon Coord",
-    price: "$545",
-    tag: "FUTUREWEAR",
-    badge: "NEW",
-    img: setTech,
-    desc: "Sleek technical fabrication in a sculpted two-piece. Built for movement. Designed for impact.",
+    name: "Rust Pleated Coord",
+    price: "$510",
+    tag: "AI EXCLUSIVE · COORD",
+    badge: "EXCLUSIVE",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesRustCoord,
+    desc: "Burnt rust satin pleated midi skirt and cropped jacket. Movement and structure in the same breath.",
   },
   {
     id: 7,
-    name: "Burgundy Femme Power Set",
-    price: "$490",
-    tag: "TONAL LUXURY",
-    badge: "NEW",
-    img: setBurgundy,
-    desc: "Deep burgundy tonal watermark coord. Rich, intentional, and unmistakably 23.",
+    name: "White Biker Jacket Set",
+    price: "$575",
+    tag: "AI EXCLUSIVE · STREETWEAR",
+    badge: "EXCLUSIVE",
+    filter: "ai-exclusive" as FilterKey,
+    img: ladiesWhiteBiker,
+    desc: "White leather biker jacket over fitted white mini. Streetwear severity. Zero compromise.",
   },
+  // ── Intimates — G-Strings (5) ───────────────────────────────────────────────
   {
     id: 8,
-    name: "Colorblock Power Suit",
-    price: "$560",
-    tag: "BOLD ARCHITECTURE",
+    name: "23 Signature G-String — Noir",
+    price: "$45",
+    tag: "INTIMATES · SIGNATURE",
     badge: "NEW",
-    img: setColorblock,
-    desc: "Sharp colorblock construction built like a suit, worn like armour. The room notices.",
+    filter: "intimates" as FilterKey,
+    img: gstringBlack,
+    desc: "Noir micro brief with 23 branded waistband. The detail no one sees — except you.",
   },
   {
     id: 9,
-    name: "Denim Femme Decon Set",
-    price: "$515",
-    tag: "RECONSTRUCTED DENIM",
+    name: "23 Signature G-String — Burgundy",
+    price: "$45",
+    tag: "INTIMATES · SIGNATURE",
     badge: "NEW",
-    img: setDenimDecon,
-    desc: "Deconstructed denim two-piece with raw edges and structural precision. Distressed luxury.",
+    filter: "intimates" as FilterKey,
+    img: gstringBurgundy,
+    desc: "Rich burgundy g-string with 23 signature waistband. Understated luxury at the foundation.",
   },
   {
     id: 10,
-    name: "Safari Khaki Luxe Co-ord",
-    price: "$480",
-    tag: "EXPEDITION LUXE",
+    name: "23 Signature G-String — Lime",
+    price: "$45",
+    tag: "INTIMATES · SIGNATURE",
     badge: "NEW",
-    img: safariKhaki,
-    desc: "Classic khaki expedition silhouette refined for the modern woman. Safari energy, luxury finish.",
+    filter: "intimates" as FilterKey,
+    img: gstringGreen,
+    desc: "Neon lime g-string with the 23 brand mark. Bold even before the first layer goes on.",
   },
   {
     id: 11,
-    name: "Olive Linen Femme Set",
-    price: "$465",
-    tag: "LINEN SERIES",
+    name: "23 Signature G-String — Nude",
+    price: "$45",
+    tag: "INTIMATES · SIGNATURE",
     badge: "NEW",
-    img: safariOlive,
-    desc: "Breathable linen-cotton blend in tonal olive. Effortless structure for any climate.",
+    filter: "intimates" as FilterKey,
+    img: gstringNude,
+    desc: "Seamless nude micro brief with 23 branding. Invisible under anything. Anything but ordinary.",
   },
   {
     id: 12,
-    name: "Tobacco & Ivory Femme",
-    price: "$455",
-    tag: "RESORT VARSITY",
+    name: "23 Signature G-String — White",
+    price: "$45",
+    tag: "INTIMATES · SIGNATURE",
     badge: "NEW",
-    img: safariTobacco,
-    desc: "Tobacco tones with ivory contrast detail. A resort set that earns its place at every table.",
+    filter: "intimates" as FilterKey,
+    img: gstringWhite,
+    desc: "Clean white g-string with signature 23 waistband detail. The purest foundation.",
   },
+  // ── Tee Colorways (5) ───────────────────────────────────────────────────────
   {
     id: 13,
-    name: "Tan Heritage Co-ord",
-    price: "$445",
-    tag: "TWILL HERITAGE",
+    name: "23 Lavender Signature Tee",
+    price: "$110",
+    tag: "TEES · COLORWAY DROP",
     badge: "NEW",
-    img: safariTan,
-    desc: "Heritage tan twill structured into a feminine two-piece. Timeless construction, modern intention.",
+    filter: "tees" as FilterKey,
+    img: teeLavender,
+    desc: "Soft lavender with 23 graphic print. Rare colorway — muted luxury for the ones who know.",
   },
   {
     id: 14,
-    name: "Military Edge Femme",
-    price: "$495",
-    tag: "FIELD DIVISION",
+    name: "23 Forest Green Signature Tee",
+    price: "$110",
+    tag: "TEES · COLORWAY DROP",
     badge: "NEW",
-    img: safariMilitary,
-    desc: "Military field construction recut for women. Structured, sharp, and impossible to ignore.",
+    filter: "tees" as FilterKey,
+    img: teeForestGreen,
+    desc: "Deep forest green heavyweight tee. Grounded. Rare. Unmistakably 23.",
   },
   {
     id: 15,
-    name: "Noir Oversized Femme Hoodie",
-    price: "$320",
-    tag: "PREMIUM HEAVYWEIGHT",
+    name: "23 Navy Signature Tee",
+    price: "$105",
+    tag: "TEES · COLORWAY DROP",
     badge: "NEW",
-    img: designHoodieBlack,
-    desc: "Heavyweight noir hoodie with an oversized, confidence-first drop shoulder. The uniform.",
+    filter: "tees" as FilterKey,
+    img: teeNavy,
+    desc: "Classic navy tee with 23 branding. The everyday elevated — navy done right.",
   },
   {
     id: 16,
-    name: "Cream Vintage Femme Hoodie",
-    price: "$305",
-    tag: "VINTAGE WASH",
+    name: "23 Tonal Black Signature Tee",
+    price: "$115",
+    tag: "TEES · COLORWAY DROP",
     badge: "NEW",
-    img: designHoodieCream,
-    desc: "Vintage-washed cream hoodie with a lived-in softness that only gets better. Premium forever-piece.",
+    filter: "tees" as FilterKey,
+    img: teeBlack23,
+    desc: "Tonal black on black — 23 graphic barely visible, deeply intentional. For the understated.",
   },
   {
     id: 17,
-    name: "Noir Femme Moto Jacket",
-    price: "$395",
-    tag: "STRUCTURED EDGE",
-    badge: "NEW",
-    img: designJacketBlack,
-    desc: "Structured noir track jacket with a feminine cut. Sharp shoulders, clean lines, full authority.",
+    name: "23 Tie-Dye Cream Tee",
+    price: "$130",
+    tag: "TEES · LIMITED RUN",
+    badge: "LIMITED",
+    filter: "tees" as FilterKey,
+    img: teeTieDye,
+    desc: "Hand-dyed cream tie-dye with 23 print overlay. No two exactly alike. Rare by nature.",
   },
+  // ── Lifestyle (3) ───────────────────────────────────────────────────────────
   {
     id: 18,
-    name: "Shadow Crewneck",
-    price: "$235",
-    tag: "MINIMAL LUXURY",
+    name: "23 FEM Lifestyle Drop I",
+    price: "$195",
+    tag: "LIFESTYLE · DROP 01",
     badge: "NEW",
-    img: designCrewneckGrey,
-    desc: "Charcoal crewneck built in premium fleece. Minimal by design. Maximum by standard.",
+    filter: "lifestyle" as FilterKey,
+    img: product1,
+    desc: "The first of the 23 × FEM lifestyle series. Premium construction. Rare availability.",
   },
   {
     id: 19,
-    name: "Rust Barrel Mini Bag",
-    price: "$255",
-    tag: "COMPACT LUXURY",
+    name: "23 FEM Lifestyle Drop II",
+    price: "$185",
+    tag: "LIFESTYLE · DROP 02",
     badge: "NEW",
-    img: bagRustBarrel,
-    desc: "Compact rust barrel bag with structured form and polished hardware. Small bag, big presence.",
+    filter: "lifestyle" as FilterKey,
+    img: product2,
+    desc: "Second piece in the FEM lifestyle drop. Precision made. Limited run.",
   },
   {
     id: 20,
-    name: "Cognac Lady Messenger",
-    price: "$295",
-    tag: "STRUCTURED CARRY",
+    name: "23 FEM Lifestyle Drop III",
+    price: "$210",
+    tag: "LIFESTYLE · DROP 03",
     badge: "NEW",
-    img: bagCognacMessenger,
-    desc: "Rich cognac leather-finish messenger with adjustable strap and 23 branded hardware. Carry everything.",
+    filter: "lifestyle" as FilterKey,
+    img: product3,
+    desc: "Third and final piece of the debut FEM lifestyle drop. The complete trilogy.",
   },
 ];
 
-type FilterKey = "all" | "heritage" | "sets" | "resort" | "essentials" | "bags";
-
-const FILTERS: { key: FilterKey; label: string }[] = [
-  { key: "all", label: "ALL 20" },
-  { key: "heritage", label: "HERITAGE" },
-  { key: "sets", label: "SETS" },
-  { key: "resort", label: "RESORT" },
-  { key: "essentials", label: "ESSENTIALS" },
-  { key: "bags", label: "BAGS" },
+const FILTERS: { key: FilterKey; label: string; count: number }[] = [
+  { key: "all", label: "ALL 20", count: 20 },
+  { key: "ai-exclusive", label: "AI EXCLUSIVES", count: 7 },
+  { key: "intimates", label: "INTIMATES", count: 5 },
+  { key: "tees", label: "TEES", count: 5 },
+  { key: "lifestyle", label: "LIFESTYLE", count: 3 },
 ];
-
-const FILTER_MAP: Record<FilterKey, number[]> = {
-  all: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
-  heritage: [1, 2, 3, 4],
-  sets: [5, 6, 7, 8, 9],
-  resort: [10, 11, 12, 13, 14],
-  essentials: [15, 16, 17, 18],
-  bags: [19, 20],
-};
 
 export default function WomensPreview() {
   const [activeFilter, setActiveFilter] = useState<FilterKey>("all");
   const [hovered, setHovered] = useState<number | null>(null);
 
-  const visible = new Set(FILTER_MAP[activeFilter]);
-  const shown = NEW_DESIGNS.filter((d) => visible.has(d.id));
+  const shown =
+    activeFilter === "all"
+      ? NEW_DESIGNS
+      : NEW_DESIGNS.filter((d) => d.filter === activeFilter);
+
+  const badgeColor = (badge: string) => {
+    if (badge === "RARE") return "bg-white text-black";
+    if (badge === "LIMITED") return "bg-yellow-400 text-black";
+    if (badge === "EXCLUSIVE") return "bg-[#A6FF00] text-black";
+    return "bg-[#A6FF00] text-black";
+  };
 
   return (
     <div className="min-h-screen bg-[#0D0D0D] text-[#EDEDED] font-sans">
-      {/* Noise overlay */}
       <div className="fixed inset-0 z-50 pointer-events-none opacity-[0.03] mix-blend-overlay bg-[url('https://grainy-gradients.vercel.app/noise.svg')]" />
 
       {/* Header */}
@@ -241,49 +270,78 @@ export default function WomensPreview() {
         <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
           <div>
             <div className="flex items-center gap-3 mb-0.5">
-              <span className="text-2xl font-black tracking-tighter" style={{ fontFamily: "Montserrat, sans-serif" }}>23</span>
-              <span className="text-xs font-bold text-[#A6FF00] border border-[#A6FF00] px-2 py-0.5 tracking-widest">× FEM</span>
+              <span className="text-2xl font-black tracking-tighter" style={{ fontFamily: "Montserrat, sans-serif" }}>
+                23
+              </span>
+              <span className="text-xs font-bold text-[#A6FF00] border border-[#A6FF00] px-2 py-0.5 tracking-widest">
+                × FEM
+              </span>
             </div>
-            <p className="text-[10px] tracking-[0.4em] text-white/40">DESIGN PREVIEW — AWAITING APPROVAL</p>
+            <p className="text-[10px] tracking-[0.4em] text-white/40">
+              DESIGN PREVIEW — AWAITING YOUR APPROVAL
+            </p>
           </div>
           <div className="text-right">
-            <p className="text-2xl font-black tracking-tighter" style={{ fontFamily: "Montserrat, sans-serif" }}>20</p>
-            <p className="text-[10px] tracking-widest text-white/40">NEW DESIGNS</p>
+            <p className="text-3xl font-black tracking-tighter" style={{ fontFamily: "Montserrat, sans-serif" }}>
+              20
+            </p>
+            <p className="text-[10px] tracking-widest text-white/40">ORIGINAL DESIGNS</p>
           </div>
         </div>
       </div>
 
-      {/* Hero strip */}
-      <div className="border-b border-white/10 bg-[#A6FF00]/5">
-        <div className="max-w-7xl mx-auto px-6 py-10 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      {/* Hero */}
+      <div className="border-b border-white/10 bg-gradient-to-b from-[#A6FF00]/5 to-transparent">
+        <div className="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6">
           <div>
-            <p className="text-[10px] tracking-[0.5em] text-[#A6FF00] mb-3">23 × FEM — NEW DROP PREVIEW</p>
-            <h1 className="text-5xl md:text-7xl font-black tracking-tighter leading-none" style={{ fontFamily: "Montserrat, sans-serif" }}>
-              20 NEW<br />
-              <span className="text-transparent" style={{ WebkitTextStroke: "2px rgba(255,255,255,0.7)" }}>
-                DESIGNS
+            <p className="text-[10px] tracking-[0.5em] text-[#A6FF00] mb-4">
+              23 × FEM — NEW DROP PREVIEW
+            </p>
+            <h1
+              className="text-6xl md:text-8xl font-black tracking-tighter leading-none"
+              style={{ fontFamily: "Montserrat, sans-serif" }}
+            >
+              20 NEW
+              <br />
+              <span
+                className="text-transparent"
+                style={{ WebkitTextStroke: "2px rgba(255,255,255,0.7)" }}
+              >
+                ORIGINALS
               </span>
             </h1>
           </div>
-          <p className="text-sm text-white/50 max-w-sm leading-relaxed">
-            Twenty exclusive new pieces for the 23 × FEM women's collection. Heritage, sets, resort, essentials, and bags — each one rare by design.
-          </p>
+          <div className="max-w-sm">
+            <p className="text-sm text-white/50 leading-relaxed mb-4">
+              7 AI-exclusive apparel designs · 5 signature g-strings · 5 new tee colorways · 3 lifestyle drops. Zero duplicates from the existing catalog.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {["AI EXCLUSIVE", "INTIMATES", "TEES", "LIFESTYLE"].map((t) => (
+                <span key={t} className="text-[10px] border border-white/20 px-2 py-1 text-white/40 tracking-widest">
+                  {t}
+                </span>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
 
-      {/* Filter tabs */}
-      <div className="max-w-7xl mx-auto px-6 py-6 flex flex-wrap gap-2 border-b border-white/10">
+      {/* Filters */}
+      <div className="max-w-7xl mx-auto px-6 py-5 flex flex-wrap gap-2 border-b border-white/10">
         {FILTERS.map((f) => (
           <button
             key={f.key}
             onClick={() => setActiveFilter(f.key)}
-            className={`text-[11px] font-bold tracking-widest px-5 py-2.5 transition-all duration-200 ${
+            className={`text-[11px] font-bold tracking-widest px-5 py-2.5 transition-all duration-200 flex items-center gap-2 ${
               activeFilter === f.key
                 ? "bg-[#A6FF00] text-black"
                 : "border border-white/20 text-white/50 hover:border-[#A6FF00] hover:text-[#A6FF00]"
             }`}
           >
             {f.label}
+            <span className={`text-[10px] ${activeFilter === f.key ? "text-black/60" : "text-white/30"}`}>
+              ({f.count})
+            </span>
           </button>
         ))}
       </div>
@@ -294,40 +352,37 @@ export default function WomensPreview() {
           {shown.map((design) => (
             <div
               key={design.id}
-              className="bg-[#0D0D0D] group cursor-default relative"
+              className="bg-[#0D0D0D] group cursor-default"
               onMouseEnter={() => setHovered(design.id)}
               onMouseLeave={() => setHovered(null)}
             >
-              {/* Image */}
               <div className="relative aspect-square overflow-hidden">
                 <img
                   src={design.img}
                   alt={design.name}
                   className={`w-full h-full object-cover transition-all duration-700 ${
-                    hovered === design.id ? "scale-110 grayscale-0" : "scale-100 grayscale-[30%]"
+                    hovered === design.id ? "scale-110" : "scale-100"
                   }`}
                 />
                 <div
                   className={`absolute inset-0 transition-all duration-500 ${
-                    hovered === design.id ? "bg-black/10" : "bg-black/30"
+                    hovered === design.id ? "bg-black/10" : "bg-black/20"
                   }`}
                 />
 
-                {/* Number badge */}
+                {/* Number */}
                 <div className="absolute top-3 left-3 bg-[#0D0D0D]/80 text-[#A6FF00] text-[10px] font-black px-2 py-0.5 tracking-widest">
                   {String(design.id).padStart(2, "0")}
                 </div>
 
-                {/* NEW/RARE badge */}
-                <div className={`absolute top-3 right-3 text-[10px] font-black px-2 py-0.5 tracking-widest ${
-                  design.badge === "RARE" ? "bg-white text-black" : "bg-[#A6FF00] text-black"
-                }`}>
+                {/* Badge */}
+                <div className={`absolute top-3 right-3 text-[10px] font-black px-2 py-0.5 tracking-widest ${badgeColor(design.badge)}`}>
                   {design.badge}
                 </div>
 
-                {/* Hover description */}
+                {/* Hover desc */}
                 <div
-                  className={`absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/95 via-black/70 to-transparent p-4 transition-all duration-500 ${
+                  className={`absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent p-4 transition-all duration-500 ${
                     hovered === design.id ? "opacity-100 translate-y-0" : "opacity-0 translate-y-3"
                   }`}
                 >
@@ -337,10 +392,10 @@ export default function WomensPreview() {
 
               {/* Info */}
               <div className="p-4 border-t border-white/10">
-                <p className="text-[9px] tracking-[0.35em] text-[#A6FF00] mb-1.5">{design.tag}</p>
+                <p className="text-[9px] tracking-[0.3em] text-[#A6FF00] mb-1.5 truncate">{design.tag}</p>
                 <div className="flex items-start justify-between gap-2">
                   <h3
-                    className={`text-[13px] font-black tracking-tight leading-snug transition-colors duration-300 ${
+                    className={`text-[12px] font-black tracking-tight leading-snug transition-colors duration-300 ${
                       hovered === design.id ? "text-[#A6FF00]" : "text-white"
                     }`}
                     style={{ fontFamily: "Montserrat, sans-serif" }}
@@ -355,20 +410,19 @@ export default function WomensPreview() {
         </div>
       </div>
 
-      {/* Bottom summary */}
-      <div className="border-t border-white/10 mt-6">
-        <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-2 md:grid-cols-5 gap-6">
+      {/* Summary */}
+      <div className="border-t border-white/10 mt-4">
+        <div className="max-w-7xl mx-auto px-6 py-10 grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
-            { label: "HERITAGE", count: 4, note: "Ankara · Kente · Bogolan · Maasai" },
-            { label: "SETS", count: 5, note: "Dragon · Tech · Burgundy · Colorblock · Denim" },
-            { label: "RESORT", count: 5, note: "Khaki · Olive · Tobacco · Tan · Military" },
-            { label: "ESSENTIALS", count: 4, note: "2 Hoodies · Jacket · Crewneck" },
-            { label: "BAGS", count: 2, note: "Rust Barrel · Cognac Messenger" },
+            { label: "AI EXCLUSIVES", count: 7, note: "Blazer Coord · Wrap Dress · Corset Palazzo · Gold Slip · Plum Suit · Rust Coord · White Biker", color: "text-[#A6FF00]" },
+            { label: "INTIMATES", count: 5, note: "Signature G-Strings — Noir · Burgundy · Lime · Nude · White", color: "text-pink-400" },
+            { label: "TEES", count: 5, note: "Lavender · Forest Green · Navy · Tonal Black · Tie-Dye Cream", color: "text-blue-400" },
+            { label: "LIFESTYLE", count: 3, note: "FEM Drop I · Drop II · Drop III", color: "text-orange-400" },
           ].map((cat) => (
             <div key={cat.label} className="border border-white/10 p-5">
-              <div className="flex items-center justify-between mb-3">
+              <div className="flex items-center justify-between mb-2">
                 <p className="text-[10px] tracking-widest text-white/40">{cat.label}</p>
-                <span className="text-xl font-black text-[#A6FF00]" style={{ fontFamily: "Montserrat, sans-serif" }}>
+                <span className={`text-2xl font-black ${cat.color}`} style={{ fontFamily: "Montserrat, sans-serif" }}>
                   {cat.count}
                 </span>
               </div>
@@ -378,17 +432,17 @@ export default function WomensPreview() {
         </div>
       </div>
 
-      {/* Approval strip */}
+      {/* Approval bar */}
       <div className="bg-[#A6FF00]/10 border-t border-[#A6FF00]/30">
         <div className="max-w-7xl mx-auto px-6 py-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <div>
             <p className="text-[10px] tracking-[0.5em] text-[#A6FF00] mb-1">AWAITING YOUR APPROVAL</p>
-            <p className="text-sm text-white/60">Review all 20 designs above — confirm to add them to the Women's Collection.</p>
+            <p className="text-sm text-white/60">
+              All 20 designs are original — no duplicates from the existing catalog. Approve to upload to the Women's Collection.
+            </p>
           </div>
-          <div className="flex items-center gap-3">
-            <div className="border border-[#A6FF00] text-[#A6FF00] text-[11px] font-black tracking-widest px-6 py-3">
-              20 DESIGNS READY
-            </div>
+          <div className="border border-[#A6FF00] text-[#A6FF00] text-[11px] font-black tracking-widest px-6 py-3 shrink-0">
+            20 ORIGINALS READY
           </div>
         </div>
       </div>
