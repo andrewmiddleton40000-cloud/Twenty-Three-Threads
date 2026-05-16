@@ -55,6 +55,20 @@ import africanNdebele from "@/assets/african-ndebele.png";
 import africanMaasai from "@/assets/african-maasai.png";
 import africanAdire from "@/assets/african-adire.png";
 
+// Bags
+import bagBlackDuffle from "@/assets/bag-black-duffle.png";
+import bagTanTote from "@/assets/bag-tan-tote.png";
+import bagBlackBackpack from "@/assets/bag-black-backpack.png";
+import bagOliveSling from "@/assets/bag-olive-sling.png";
+import bagBurgundyDuffel from "@/assets/bag-burgundy-duffel.png";
+
+// Drawstring Bags
+import drawBlackCinch from "@/assets/draw-black-cinch.png";
+import drawGreenReflective from "@/assets/draw-green-reflective.png";
+import drawWhiteBold from "@/assets/draw-white-bold.png";
+import drawNavyGold from "@/assets/draw-navy-gold.png";
+import drawSandLeather from "@/assets/draw-sand-leather.png";
+
 // Accessories
 import acc1 from "@/assets/acc-1.png";
 import acc2 from "@/assets/acc-2.png";
@@ -103,6 +117,16 @@ const PRODUCTS = [
   { id: 28, name: "Ndebele Geometric", price: "$470", img: africanNdebele, category: "africa" },
   { id: 29, name: "Maasai Shuka Plaid", price: "$435", img: africanMaasai, category: "africa" },
   { id: 30, name: "Adire Indigo Set", price: "$445", img: africanAdire, category: "africa" },
+  { id: 41, name: "23 Black Duffle", price: "$195", img: bagBlackDuffle, category: "bags" },
+  { id: 42, name: "23 Tan Leather Tote", price: "$225", img: bagTanTote, category: "bags" },
+  { id: 43, name: "23 Black Backpack", price: "$245", img: bagBlackBackpack, category: "bags" },
+  { id: 44, name: "23 Olive Gold Sling", price: "$175", img: bagOliveSling, category: "bags" },
+  { id: 45, name: "23 Burgundy Duffel", price: "$210", img: bagBurgundyDuffel, category: "bags" },
+  { id: 46, name: "23 Black Cinch", price: "$65", img: drawBlackCinch, category: "draws" },
+  { id: 47, name: "23 Green Reflective", price: "$75", img: drawGreenReflective, category: "draws" },
+  { id: 48, name: "23 White Bold", price: "$65", img: drawWhiteBold, category: "draws" },
+  { id: 49, name: "23 Navy Gold", price: "$80", img: drawNavyGold, category: "draws" },
+  { id: 50, name: "23 Sand & Leather", price: "$85", img: drawSandLeather, category: "draws" },
   { id: 13, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
   { id: 14, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
   { id: 15, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
@@ -149,6 +173,20 @@ const COLLECTIONS = [
     preview: [africanAnkara, africanKente, africanNdebele],
   },
   {
+    id: 6,
+    name: "BAGS",
+    img: collection1,
+    subtitle: "5 STYLES",
+    preview: [bagBlackDuffle, bagTanTote, bagBlackBackpack],
+  },
+  {
+    id: 7,
+    name: "DRAWSTRING BAGS",
+    img: collection3,
+    subtitle: "5 STYLES",
+    preview: [drawBlackCinch, drawWhiteBold, drawNavyGold],
+  },
+  {
     id: 5,
     name: "ACCESSORIES",
     img: collection3,
@@ -171,7 +209,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "accessories">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "accessories">("all");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
 
@@ -190,6 +228,8 @@ export default function Home() {
     if (activeTab === "sets") return "SETS";
     if (activeTab === "safari") return "SAFARI";
     if (activeTab === "africa") return "AFRICAN HERITAGE";
+    if (activeTab === "bags") return "BAGS";
+    if (activeTab === "draws") return "DRAWSTRING BAGS";
     return "ACCESSORIES";
   };
 
@@ -366,11 +406,13 @@ export default function Home() {
                { key: "sets", label: "SETS" },
                { key: "safari", label: "SAFARI" },
                { key: "africa", label: "AFRICAN HERITAGE" },
+               { key: "bags", label: "BAGS" },
+               { key: "draws", label: "DRAWSTRING BAGS" },
                { key: "accessories", label: "ACCESSORIES" },
              ].map(({ key, label }) => (
                 <button
                    key={key}
-                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "accessories")}
+                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "accessories")}
                    className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors whitespace-nowrap flex-shrink-0 ${
                       activeTab === key ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
                    }`}
