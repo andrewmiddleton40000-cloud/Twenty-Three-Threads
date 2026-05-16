@@ -19,6 +19,14 @@ import designHoodieCream from "@/assets/design-hoodie-cream.png";
 import designShortsBlack from "@/assets/design-shorts-black.png";
 import designCrewneckGrey from "@/assets/design-crewneck-grey.png";
 
+// Sets
+import setColorblock from "@/assets/set-colorblock.png";
+import setDragon from "@/assets/set-dragon.png";
+import setBurgundy from "@/assets/set-burgundy.png";
+import setTech from "@/assets/set-tech.png";
+import setCreamGold from "@/assets/set-cream-gold.png";
+import setDenimDecon from "@/assets/set-denim-decon.png";
+
 // Accessories
 import acc1 from "@/assets/acc-1.png";
 import acc2 from "@/assets/acc-2.png";
@@ -39,12 +47,18 @@ const PRODUCTS = [
   { id: 4, name: "Athletic Shorts", price: "$145", img: designShortsBlack, category: "apparel" },
   { id: 5, name: "Vintage Hoodie", price: "$265", img: designHoodieCream, category: "apparel" },
   { id: 6, name: "Crewneck", price: "$185", img: designCrewneckGrey, category: "apparel" },
-  { id: 7, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
-  { id: 8, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
-  { id: 9, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
-  { id: 10, name: "23 Socks", price: "$35", img: acc4, category: "accessories" },
-  { id: 11, name: "23 Crossbody Bag", price: "$145", img: acc5, category: "accessories" },
-  { id: 12, name: "23 Neck Gaiter", price: "$45", img: acc4, category: "accessories" },
+  { id: 7, name: "Color Block Set", price: "$420", img: setColorblock, category: "sets" },
+  { id: 8, name: "Iridescent Dragon Set", price: "$580", img: setDragon, category: "sets" },
+  { id: 9, name: "Tonal Watermark Set", price: "$460", img: setBurgundy, category: "sets" },
+  { id: 10, name: "Techwear Set", price: "$495", img: setTech, category: "sets" },
+  { id: 11, name: "Silk Palazzo Set", price: "$640", img: setCreamGold, category: "sets" },
+  { id: 12, name: "Deconstructed Denim Set", price: "$510", img: setDenimDecon, category: "sets" },
+  { id: 13, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
+  { id: 14, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
+  { id: 15, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
+  { id: 16, name: "23 Socks", price: "$35", img: acc4, category: "accessories" },
+  { id: 17, name: "23 Crossbody Bag", price: "$145", img: acc5, category: "accessories" },
+  { id: 18, name: "23 Neck Gaiter", price: "$45", img: acc4, category: "accessories" },
 ];
 
 const ACCESSORIES_ITEMS = [
@@ -65,17 +79,17 @@ const COLLECTIONS = [
   },
   {
     id: 2,
-    name: "ACCESSORIES",
+    name: "SETS",
     img: collection2,
-    subtitle: "8 PIECES",
-    preview: [acc1, acc2, acc3],
+    subtitle: "6 SETS — SHIRTS & TROUSERS",
+    preview: [setColorblock, setDragon, setBurgundy],
   },
   {
     id: 3,
-    name: "FOOTWEAR",
+    name: "ACCESSORIES",
     img: collection3,
-    subtitle: "COMING SOON",
-    preview: [],
+    subtitle: "8 PIECES",
+    preview: [acc1, acc2, acc3],
   },
 ];
 
@@ -93,7 +107,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "accessories">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "sets" | "accessories">("all");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
 
@@ -108,6 +122,7 @@ export default function Home() {
   const getSectionTitle = () => {
     if (activeTab === "all") return "FULL COLLECTION";
     if (activeTab === "apparel") return "APPAREL";
+    if (activeTab === "sets") return "SETS";
     return "ACCESSORIES";
   };
 
@@ -276,16 +291,16 @@ export default function Home() {
             </FadeIn>
           </div>
 
-          <div className="flex items-center gap-8 mb-12 border-b border-border/50">
-             {["all", "apparel", "accessories"].map((tab) => (
+          <div className="flex items-center gap-8 mb-12 border-b border-border/50 overflow-x-auto scrollbar-none">
+             {["all", "apparel", "sets", "accessories"].map((tab) => (
                 <button
                    key={tab}
-                   onClick={() => setActiveTab(tab as any)}
-                   className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors ${
+                   onClick={() => setActiveTab(tab as "all" | "apparel" | "sets" | "accessories")}
+                   className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors whitespace-nowrap flex-shrink-0 ${
                       activeTab === tab ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
                    }`}
                 >
-                   {tab}
+                   {tab === "sets" ? "SETS — SHIRTS & TROUSERS" : tab}
                 </button>
              ))}
           </div>
