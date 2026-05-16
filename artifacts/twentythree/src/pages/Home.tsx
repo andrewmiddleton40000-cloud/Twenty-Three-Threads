@@ -27,6 +27,14 @@ import setTech from "@/assets/set-tech.png";
 import setCreamGold from "@/assets/set-cream-gold.png";
 import setDenimDecon from "@/assets/set-denim-decon.png";
 
+// Safari Sets
+import safariKhaki from "@/assets/safari-khaki.png";
+import safariOlive from "@/assets/safari-olive.png";
+import safariTan from "@/assets/safari-tan.png";
+import safariMilitary from "@/assets/safari-military.png";
+import safariRose from "@/assets/safari-rose.png";
+import safariTobacco from "@/assets/safari-tobacco.png";
+
 // Accessories
 import acc1 from "@/assets/acc-1.png";
 import acc2 from "@/assets/acc-2.png";
@@ -53,6 +61,12 @@ const PRODUCTS = [
   { id: 10, name: "Techwear Set", price: "$495", img: setTech, category: "sets" },
   { id: 11, name: "Silk Palazzo Set", price: "$640", img: setCreamGold, category: "sets" },
   { id: 12, name: "Deconstructed Denim Set", price: "$510", img: setDenimDecon, category: "sets" },
+  { id: 19, name: "Classic Khaki Expedition", price: "$395", img: safariKhaki, category: "safari" },
+  { id: 20, name: "Olive Linen Luxury", price: "$425", img: safariOlive, category: "safari" },
+  { id: 21, name: "Heritage Tan Twill", price: "$380", img: safariTan, category: "safari" },
+  { id: 22, name: "Military Field Division", price: "$460", img: safariMilitary, category: "safari" },
+  { id: 23, name: "Desert Rose Resort", price: "$410", img: safariRose, category: "safari" },
+  { id: 24, name: "Tobacco & Ivory Varsity", price: "$440", img: safariTobacco, category: "safari" },
   { id: 13, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
   { id: 14, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
   { id: 15, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
@@ -86,8 +100,15 @@ const COLLECTIONS = [
   },
   {
     id: 3,
-    name: "ACCESSORIES",
+    name: "SAFARI",
     img: collection3,
+    subtitle: "6 HERITAGE SETS",
+    preview: [safariKhaki, safariOlive, safariTan],
+  },
+  {
+    id: 4,
+    name: "ACCESSORIES",
+    img: collection1,
     subtitle: "8 PIECES",
     preview: [acc1, acc2, acc3],
   },
@@ -107,7 +128,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "sets" | "accessories">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "sets" | "safari" | "accessories">("all");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
 
@@ -123,6 +144,7 @@ export default function Home() {
     if (activeTab === "all") return "FULL COLLECTION";
     if (activeTab === "apparel") return "APPAREL";
     if (activeTab === "sets") return "SETS";
+    if (activeTab === "safari") return "SAFARI";
     return "ACCESSORIES";
   };
 
@@ -292,15 +314,21 @@ export default function Home() {
           </div>
 
           <div className="flex items-center gap-8 mb-12 border-b border-border/50 overflow-x-auto scrollbar-none">
-             {["all", "apparel", "sets", "accessories"].map((tab) => (
+             {[
+               { key: "all", label: "ALL" },
+               { key: "apparel", label: "APPAREL" },
+               { key: "sets", label: "SETS" },
+               { key: "safari", label: "SAFARI" },
+               { key: "accessories", label: "ACCESSORIES" },
+             ].map(({ key, label }) => (
                 <button
-                   key={tab}
-                   onClick={() => setActiveTab(tab as "all" | "apparel" | "sets" | "accessories")}
+                   key={key}
+                   onClick={() => setActiveTab(key as "all" | "apparel" | "sets" | "safari" | "accessories")}
                    className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors whitespace-nowrap flex-shrink-0 ${
-                      activeTab === tab ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
+                      activeTab === key ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
                    }`}
                 >
-                   {tab === "sets" ? "SETS — SHIRTS & TROUSERS" : tab}
+                   {label}
                 </button>
              ))}
           </div>
@@ -420,7 +448,7 @@ export default function Home() {
             </div>
           </FadeIn>
           <FadeIn delay={0.1}>
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
               {COLLECTIONS.map((collection) => (
                 <div key={collection.id} className="relative aspect-[4/5] group overflow-hidden bg-card cursor-pointer">
                   {/* Background image */}

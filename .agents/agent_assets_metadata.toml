@@ -156,6 +156,42 @@ uri = "file://artifacts/twentythree/src/assets/set-denim-decon.png"
 type = "image"
 title = "deconstructed denim oversized shirt trouser set"
 
+[[generated]]
+id = "i4FNNpYdjf5kdTLOTHHEN"
+uri = "file://artifacts/twentythree/src/assets/safari-khaki.png"
+type = "image"
+title = "classic khaki safari shirt trouser set"
+
+[[generated]]
+id = "USj5Z3lTMzHD5OwPUCfZS"
+uri = "file://artifacts/twentythree/src/assets/safari-olive.png"
+type = "image"
+title = "olive linen luxury safari shirt trousers set"
+
+[[generated]]
+id = "W7gJwOrbKrQnpYXNGQLbM"
+uri = "file://artifacts/twentythree/src/assets/safari-tan.png"
+type = "image"
+title = "tan twill heritage safari set"
+
+[[generated]]
+id = "QIZTuKczUwQXcMpbp2oW6"
+uri = "file://artifacts/twentythree/src/assets/safari-military.png"
+type = "image"
+title = "military grey safari field division set"
+
+[[generated]]
+id = "dWLgyxzCCBQgA50cTALlk"
+uri = "file://artifacts/twentythree/src/assets/safari-rose.png"
+type = "image"
+title = "dusty rose cream luxury resort safari set"
+
+[[generated]]
+id = "QPIkxSx5hC7JPVQuruSIz"
+uri = "file://artifacts/twentythree/src/assets/safari-tobacco.png"
+type = "image"
+title = "tobacco brown ivory safari varsity set"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -227,3 +263,39 @@ id = "NLtHYc-WU_qIoDJyqhoyz"
 uri = "file://artifacts/twentythree/src/assets/set-denim-decon.png"
 type = "image"
 title = "Set 06 — Deconstructed Denim (Charcoal & White)"
+
+[[outputs]]
+id = "J394hKfoP7QezIIsSYQ2N"
+uri = "file://artifacts/twentythree/src/assets/safari-khaki.png"
+type = "image"
+title = "Safari 01 — Classic Khaki Expedition"
+
+[[outputs]]
+id = "z2JFAT9vlzRd6R45IDyB0"
+uri = "file://artifacts/twentythree/src/assets/safari-olive.png"
+type = "image"
+title = "Safari 02 — Olive Linen Luxury"
+
+[[outputs]]
+id = "94D9qmxenO9u2IuIihXOk"
+uri = "file://artifacts/twentythree/src/assets/safari-tan.png"
+type = "image"
+title = "Safari 03 — Heritage Tan Twill"
+
+[[outputs]]
+id = "wSKQ7VPuipQkvLldJ7NI6"
+uri = "file://artifacts/twentythree/src/assets/safari-military.png"
+type = "image"
+title = "Safari 04 — Military Field Division"
+
+[[outputs]]
+id = "40Gkpe_E81xfVNnXilKsd"
+uri = "file://artifacts/twentythree/src/assets/safari-rose.png"
+type = "image"
+title = "Safari 05 — Desert Rose Resort"
+
+[[outputs]]
+id = "bi1t2dezVm-wk2aqeeUVn"
+uri = "file://artifacts/twentythree/src/assets/safari-tobacco.png"
+type = "image"
+title = "Safari 06 — Tobacco & Ivory Varsity"
