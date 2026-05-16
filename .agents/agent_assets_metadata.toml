@@ -676,58 +676,58 @@ title = "10 — Sand & Leather Drawstring"
 id = "1PK9UT0QCJIEkBesFXW_T"
 uri = "file://artifacts/twentythree/src/assets/bag-cognac-messenger.png"
 type = "image"
-title = "06 — Cognac Leather Messenger"
+title = "Bag 06 — Cognac Leather Messenger · $255"
 
 [[outputs]]
 id = "Lj8PgFqGd4o8QPriRKe34"
 uri = "file://artifacts/twentythree/src/assets/bag-white-gym.png"
 type = "image"
-title = "07 — White Gym Bag"
+title = "Bag 07 — White Gym Bag · $185"
 
 [[outputs]]
 id = "r3ZLAY61O8K8NqOJo67FW"
 uri = "file://artifacts/twentythree/src/assets/bag-quilted-black.png"
 type = "image"
-title = "08 — Black Quilted Chain Bag"
+title = "Bag 08 — Black Quilted Chain Bag · $295"
 
 [[outputs]]
 id = "fXTqj3EK5AKsLZL6bFXla"
 uri = "file://artifacts/twentythree/src/assets/bag-rust-barrel.png"
 type = "image"
-title = "09 — Rust Barrel Bag"
+title = "Bag 09 — Rust Barrel Bag · $195"
 
 [[outputs]]
 id = "IvRb_u7Z5gW9PLuHixLwd"
 uri = "file://artifacts/twentythree/src/assets/bag-camo-duffel.png"
 type = "image"
-title = "10 — Camo Tactical Duffel"
+title = "Bag 10 — Camo Tactical Duffel · $220"
 
 [[outputs]]
 id = "EXoFjcq9eylRncou5iB5m"
 uri = "file://artifacts/twentythree/src/assets/underwear-black-boxer.png"
 type = "image"
-title = "01 — Black Boxer Brief"
+title = "Underwear 01 — Black Boxer Brief · $45"
 
 [[outputs]]
 id = "wUcE2XWVFxCpsKydL1wVp"
 uri = "file://artifacts/twentythree/src/assets/underwear-grey-boxer.png"
 type = "image"
-title = "02 — Grey Boxer Brief"
+title = "Underwear 02 — Grey Boxer Brief · $45"
 
 [[outputs]]
 id = "BjZM5EKbsH9GVUAh_pN5Y"
 uri = "file://artifacts/twentythree/src/assets/underwear-navy-boxer.png"
 type = "image"
-title = "03 — Navy Gold Boxer"
+title = "Underwear 03 — Navy Gold Boxer · $50"
 
 [[outputs]]
 id = "jrO9mWpw2dTNhFNtvv4Ag"
 uri = "file://artifacts/twentythree/src/assets/underwear-white-boxer.png"
 type = "image"
-title = "04 — White Boxer Brief"
+title = "Underwear 04 — White Boxer Brief · $45"
 
 [[outputs]]
 id = "s8-Tu1_Tp_KyNNZaKYDcC"
 uri = "file://artifacts/twentythree/src/assets/underwear-burgundy-boxer.png"
 type = "image"
-title = "05 — Burgundy Boxer"
+title = "Underwear 05 — Burgundy Boxer · $45"
