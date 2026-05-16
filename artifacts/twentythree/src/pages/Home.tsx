@@ -1,6 +1,8 @@
 import { useState, useEffect } from "react";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
 import { ShoppingCart, Menu, X, ArrowRight, Instagram, Twitter, Plus } from "lucide-react";
+import { useCart } from "@/context/CartContext";
+import CartDrawer from "@/components/CartDrawer";
 import { SiTiktok } from "react-icons/si";
 
 // Images
@@ -111,6 +113,10 @@ import acc5 from "@/assets/acc-5.png";
 // Reference brand boards
 import brandBoard1 from "@assets/file_000000009090720aa56c51267c3bf560_1779088849205.png";
 import brandBoard2 from "@assets/file_000000002c6471f48808ad469c524d6f_1779088849258.png";
+
+function parsePriceToCents(price: string): number {
+  return parseInt(price.replace(/[$,]/g, ""), 10) * 100;
+}
 
 const NAV_LINKS = ["SHOP", "COLLECTIONS", "ABOUT", "LOOKBOOK"];
 
@@ -270,6 +276,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 );
 
 export default function Home() {
+  const { addItem, totalItems, openCart } = useCart();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories">("all");
@@ -328,8 +335,8 @@ export default function Home() {
           </div>
 
           <div className="flex items-center justify-end gap-6 flex-1">
-            <button className="hidden md:flex items-center gap-2 group hover:text-primary transition-colors">
-              <span className="text-xs font-bold tracking-widest">CART [0]</span>
+            <button onClick={openCart} className="hidden md:flex items-center gap-2 group hover:text-primary transition-colors">
+              <span className="text-xs font-bold tracking-widest">CART [{totalItems}]</span>
               <ShoppingCart size={18} className="group-hover:text-primary transition-colors" />
             </button>
             <button className="md:hidden" onClick={() => setIsMenuOpen(true)}>
@@ -373,9 +380,10 @@ export default function Home() {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.5 }}
-                className="mt-12 text-primary font-bold tracking-widest"
+                className="mt-12 text-primary font-bold tracking-widest cursor-pointer"
+                onClick={() => { setIsMenuOpen(false); openCart(); }}
               >
-                CART [0]
+                CART [{totalItems}]
               </motion.div>
             </div>
           </motion.div>
@@ -505,7 +513,10 @@ export default function Home() {
                         className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                       />
                       <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                        <button className="bg-primary text-black px-8 py-4 font-bold tracking-widest text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 hover:bg-white">
+                        <button
+                          onClick={() => addItem({ id: product.id, name: product.name, price: product.price, priceInCents: parsePriceToCents(product.price), category: product.category, img: product.img })}
+                          className="bg-primary text-black px-8 py-4 font-bold tracking-widest text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 hover:bg-white"
+                        >
                           ADD TO CART
                         </button>
                       </div>
@@ -563,7 +574,10 @@ export default function Home() {
                     <p className="font-bold tracking-wide uppercase text-sm">{item.name}</p>
                     <p className="text-primary font-bold text-sm mt-1">{item.price}</p>
                   </div>
-                  <button className="w-10 h-10 border border-border flex items-center justify-center hover:bg-primary hover:text-black hover:border-primary transition-colors">
+                  <button
+                    onClick={() => addItem({ id: item.id + 1000, name: item.name, price: item.price, priceInCents: parsePriceToCents(item.price), category: "accessories", img: item.img })}
+                    className="w-10 h-10 border border-border flex items-center justify-center hover:bg-primary hover:text-black hover:border-primary transition-colors"
+                  >
                     <Plus size={16} />
                   </button>
                 </div>
@@ -829,6 +843,8 @@ export default function Home() {
           </div>
         </div>
       </footer>
+
+      <CartDrawer />
     </div>
   );
 }
