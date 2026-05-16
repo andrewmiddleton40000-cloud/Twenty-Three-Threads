@@ -690,6 +690,66 @@ uri = "file://artifacts/twentythree/src/assets/longs-clean-parachute-silver.png"
 type = "image"
 title = "clean silver parachute cargo pants"
 
+[[generated]]
+id = "5S1FJRNIBxAhDiHVkvu5n"
+uri = "file://artifacts/twentythree/src/assets/hat-snapback-black-lime.png"
+type = "image"
+title = "snapback black lime cap"
+
+[[generated]]
+id = "F8-wVFopRij8D_CNZ8NnI"
+uri = "file://artifacts/twentythree/src/assets/hat-dad-olive.png"
+type = "image"
+title = "olive dad cap"
+
+[[generated]]
+id = "WcwNWTyXsJoweAKP9w7zX"
+uri = "file://artifacts/twentythree/src/assets/hat-bucket-newspaper.png"
+type = "image"
+title = "newspaper print bucket hat"
+
+[[generated]]
+id = "z4qTRTH7_YNUf4j0ktIeV"
+uri = "file://artifacts/twentythree/src/assets/hat-trucker-charcoal.png"
+type = "image"
+title = "charcoal trucker cap"
+
+[[generated]]
+id = "o3X1VrqnTaIpQkz8olZfI"
+uri = "file://artifacts/twentythree/src/assets/hat-fedora-burgundy.png"
+type = "image"
+title = "burgundy fedora hat"
+
+[[generated]]
+id = "nGkSPEKDcRVw9nVIsHofL"
+uri = "file://artifacts/twentythree/src/assets/warmer-beanie-forest-green.png"
+type = "image"
+title = "forest green beanie warmer"
+
+[[generated]]
+id = "5GY6gaIuxvZRIi_Qprs0s"
+uri = "file://artifacts/twentythree/src/assets/warmer-gaiter-black-reflective.png"
+type = "image"
+title = "black reflective neck gaiter"
+
+[[generated]]
+id = "XeD79VrByfsbAiku7IdzO"
+uri = "file://artifacts/twentythree/src/assets/warmer-earband-charcoal-gold.png"
+type = "image"
+title = "charcoal gold ear warmer"
+
+[[generated]]
+id = "i0vak2j3eRtBp0qRFUqIr"
+uri = "file://artifacts/twentythree/src/assets/hat-5panel-cobalt.png"
+type = "image"
+title = "cobalt five panel cap"
+
+[[generated]]
+id = "GPbgUbN8oxQaWHR162SCS"
+uri = "file://artifacts/twentythree/src/assets/warmer-balaclava-black.png"
+type = "image"
+title = "black balaclava warmer"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -1175,3 +1235,63 @@ id = "1JTwGnYKPGMG_6fWMDac_"
 uri = "file://artifacts/twentythree/src/assets/longs-clean-parachute-silver.png"
 type = "image"
 title = "Clean Silver Parachute Cargo — Nylon, zippered thigh pockets, ankle straps, reflective '23'"
+
+[[outputs]]
+id = "5YzkisC65G4HqiGqlMPfb"
+uri = "file://artifacts/twentythree/src/assets/hat-snapback-black-lime.png"
+type = "image"
+title = "Snapback Cap — Black, neon lime '23' embroidery, flat brim"
+
+[[outputs]]
+id = "Ox50tsu9fMtD9Pu29J-Jg"
+uri = "file://artifacts/twentythree/src/assets/hat-dad-olive.png"
+type = "image"
+title = "Dad Cap — Washed olive, tonal '23' embroidery, metal buckle"
+
+[[outputs]]
+id = "qaqFfv0f8xAS80AIYyqqB"
+uri = "file://artifacts/twentythree/src/assets/hat-bucket-newspaper.png"
+type = "image"
+title = "Bucket Hat — Newspaper print, reversible solid black, '23' on brim"
+
+[[outputs]]
+id = "VB-GwbglOxLYeecexLH-5"
+uri = "file://artifacts/twentythree/src/assets/hat-trucker-charcoal.png"
+type = "image"
+title = "Trucker Cap — Charcoal front, black mesh back, neon green '23' patch"
+
+[[outputs]]
+id = "E1gXORHj1SJiQ4z523uis"
+uri = "file://artifacts/twentythree/src/assets/hat-fedora-burgundy.png"
+type = "image"
+title = "Fedora — Burgundy wool felt, black ribbon band, '23' metal pin"
+
+[[outputs]]
+id = "PWHYIYnyQtKAcOWi-OtlQ"
+uri = "file://artifacts/twentythree/src/assets/hat-5panel-cobalt.png"
+type = "image"
+title = "Five Panel Cap — Cobalt blue, white '23' logo, leather brim"
+
+[[outputs]]
+id = "WqP6ymNchWyR8-ZNRtcb_"
+uri = "file://artifacts/twentythree/src/assets/warmer-beanie-forest-green.png"
+type = "image"
+title = "Beanie — Forest green ribbed knit, '23' woven pattern, slouch style"
+
+[[outputs]]
+id = "kIQLD8wbsnliKbljMVHFu"
+uri = "file://artifacts/twentythree/src/assets/warmer-gaiter-black-reflective.png"
+type = "image"
+title = "Neck Gaiter — Black fleece, reflective '23' logo, face mask & headband"
+
+[[outputs]]
+id = "Q9yIDjOBJ5HKRIKpbrEZb"
+uri = "file://artifacts/twentythree/src/assets/warmer-earband-charcoal-gold.png"
+type = "image"
+title = "Ear Warmer — Charcoal plush fleece, wide band, '23' in gold"
+
+[[outputs]]
+id = "-5tGEdSCU5Rst4SBn69gG"
+uri = "file://artifacts/twentythree/src/assets/warmer-balaclava-black.png"
+type = "image"
+title = "Balaclava — Matte black knit, neon lime '23' on forehead, full face"

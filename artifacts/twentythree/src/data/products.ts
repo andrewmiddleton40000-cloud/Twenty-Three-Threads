@@ -1,4 +1,15 @@
 // ─── Product Images ───────────────────────────────────────────────────────────
+import hatSnapbackBlackLime from "@/assets/hat-snapback-black-lime.png";
+import hatDadOlive from "@/assets/hat-dad-olive.png";
+import hatBucketNewspaper from "@/assets/hat-bucket-newspaper.png";
+import hatTruckerCharcoal from "@/assets/hat-trucker-charcoal.png";
+import hatFedoraBurgundy from "@/assets/hat-fedora-burgundy.png";
+import hat5PanelCobalt from "@/assets/hat-5panel-cobalt.png";
+import warmerBeanieForestGreen from "@/assets/warmer-beanie-forest-green.png";
+import warmerGaiterBlackReflective from "@/assets/warmer-gaiter-black-reflective.png";
+import warmerEarbandCharcoalGold from "@/assets/warmer-earband-charcoal-gold.png";
+import warmerBalaclavaBlack from "@/assets/warmer-balaclava-black.png";
+
 import shortsRippedCharcoal from "@/assets/shorts-ripped-charcoal.png";
 import shortsCleanOlive from "@/assets/shorts-clean-olive.png";
 import shortsRippedAcid from "@/assets/shorts-ripped-acid.png";
@@ -116,6 +127,9 @@ export {
   shortsRippedBleachedWhite, shortsRippedBikerBlackGold, shortsCleanLinenSand, shortsCleanCamoMilitary,
   longsRippedBlackSkinny, longsRippedFlareBlue, longsCleanTrackCobalt, longsCleanTailoredGreen,
   shortsRippedRustAsymmetric, longsCleanParachuteSilver,
+  hatSnapbackBlackLime, hatDadOlive, hatBucketNewspaper, hatTruckerCharcoal,
+  hatFedoraBurgundy, hat5PanelCobalt,
+  warmerBeanieForestGreen, warmerGaiterBlackReflective, warmerEarbandCharcoalGold, warmerBalaclavaBlack,
 };
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -145,6 +159,7 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   underwear: "The foundation of the outfit. Premium fabrics with precision-cut construction and a fit that holds. 23 quality from the ground up, before the first layer.",
   accessories: "The final detail that completes the look. Every accessory is crafted to the same 23 standard — no filler, no compromise.",
   bottoms: "Cut to move, built to last. From ripped denim to clean-cut cargo, the 23 bottoms collection covers every register — distressed edge, tailored precision, and everything in between.",
+  headwear: "Every look starts at the top. 23 headwear is built for the streets — structured caps, statement hats, and warmers that finish the fit with the same uncompromising standard.",
 };
 
 const CATEGORY_DETAILS: Record<string, string[]> = {
@@ -158,6 +173,7 @@ const CATEGORY_DETAILS: Record<string, string[]> = {
   underwear: ["Premium modal-cotton blend", "No-roll waistband", "Tagless comfort cut", "23 branded waistband", "Machine washable"],
   accessories: ["Premium construction", "23 brand detail", "Adjustable fit", "Durable materials", "Spot clean"],
   bottoms: ["Premium denim or technical fabric", "23 signature branding", "Reinforced stitching", "Available in ripped & clean", "Machine washable"],
+  headwear: ["Premium fabric construction", "23 embroidered or printed branding", "Adjustable fit where applicable", "Structured or relaxed silhouette", "Spot clean recommended"],
 };
 
 function getSizes(category: string): string[] {
@@ -258,7 +274,17 @@ export const PRODUCTS: Product[] = [
   { id: 89, name: "23 Cobalt Track Pants",            price: "$205", img: longsCleanTrackCobalt,       category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
   { id: 90, name: "23 Tailored Forest Green Pants",   price: "$245", img: longsCleanTailoredGreen,     category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
   { id: 91, name: "23 Rust Asymmetric Shorts",        price: "$195", img: shortsRippedRustAsymmetric,  category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
-  { id: 92, name: "23 Silver Parachute Cargo Pants",  price: "$255", img: longsCleanParachuteSilver,   category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 92, name: "23 Silver Parachute Cargo Pants",  price: "$255", img: longsCleanParachuteSilver,   category: "bottoms",   description: CATEGORY_DESCRIPTIONS.bottoms,   sizes: getSizes("bottoms"),   details: CATEGORY_DETAILS.bottoms },
+  { id: 93,  name: "23 Snapback Cap",                 price: "$95",  img: hatSnapbackBlackLime,         category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 94,  name: "23 Olive Dad Cap",                price: "$85",  img: hatDadOlive,                  category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 95,  name: "23 Newspaper Bucket Hat",         price: "$110", img: hatBucketNewspaper,           category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 96,  name: "23 Charcoal Trucker Cap",         price: "$90",  img: hatTruckerCharcoal,           category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 97,  name: "23 Burgundy Fedora",              price: "$165", img: hatFedoraBurgundy,            category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 98,  name: "23 Cobalt Five Panel Cap",        price: "$95",  img: hat5PanelCobalt,              category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 99,  name: "23 Forest Green Beanie",          price: "$75",  img: warmerBeanieForestGreen,      category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 100, name: "23 Reflective Neck Gaiter",       price: "$65",  img: warmerGaiterBlackReflective,  category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 101, name: "23 Charcoal Gold Ear Warmer",     price: "$55",  img: warmerEarbandCharcoalGold,    category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+  { id: 102, name: "23 Black Balaclava",              price: "$85",  img: warmerBalaclavaBlack,         category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
 ];
 
 export function getProductById(id: number): Product | undefined {
