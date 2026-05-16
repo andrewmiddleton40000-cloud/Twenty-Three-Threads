@@ -408,6 +408,66 @@ uri = "file://attached_assets/preview-draw-5.png"
 type = "image"
 title = "sand leather drawstring 23"
 
+[[generated]]
+id = "Mq5zV8_-VZlIi7UL0mCn6"
+uri = "file://artifacts/twentythree/src/assets/bag-cognac-messenger.png"
+type = "image"
+title = "cognac leather messenger 23"
+
+[[generated]]
+id = "AzHx733hRgrQNfTmTN2oH"
+uri = "file://artifacts/twentythree/src/assets/bag-white-gym.png"
+type = "image"
+title = "white green gym bag 23"
+
+[[generated]]
+id = "cmCL662J1GmxGtTvkzNTb"
+uri = "file://artifacts/twentythree/src/assets/bag-quilted-black.png"
+type = "image"
+title = "black quilted gold chain bag 23"
+
+[[generated]]
+id = "GeDt5NebcLM5z1RHtfm7i"
+uri = "file://artifacts/twentythree/src/assets/bag-rust-barrel.png"
+type = "image"
+title = "rust barrel bag 23"
+
+[[generated]]
+id = "a7VBEOECROUdeEkVo6AWA"
+uri = "file://artifacts/twentythree/src/assets/bag-camo-duffel.png"
+type = "image"
+title = "camo tactical duffel 23"
+
+[[generated]]
+id = "118DZJ4WcR9ytlKHftEsu"
+uri = "file://artifacts/twentythree/src/assets/underwear-black-boxer.png"
+type = "image"
+title = "black boxer briefs 23"
+
+[[generated]]
+id = "ufoKqaJ2VTBIdo5m9Vcyi"
+uri = "file://artifacts/twentythree/src/assets/underwear-grey-boxer.png"
+type = "image"
+title = "grey boxer briefs 23"
+
+[[generated]]
+id = "g34AR5C96q-S0ayj4_yT5"
+uri = "file://artifacts/twentythree/src/assets/underwear-navy-boxer.png"
+type = "image"
+title = "navy gold boxer briefs 23"
+
+[[generated]]
+id = "bx9yg3oIekrzvfCoe8E3n"
+uri = "file://artifacts/twentythree/src/assets/underwear-white-boxer.png"
+type = "image"
+title = "white boxer briefs 23"
+
+[[generated]]
+id = "nBi3TckILTV6uVUut1c5S"
+uri = "file://artifacts/twentythree/src/assets/underwear-burgundy-boxer.png"
+type = "image"
+title = "burgundy boxer briefs 23"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -611,3 +671,63 @@ id = "opF9eMpJrkuXe-dDnXrxe"
 uri = "file://attached_assets/preview-draw-5.png"
 type = "image"
 title = "10 — Sand & Leather Drawstring"
+
+[[outputs]]
+id = "1PK9UT0QCJIEkBesFXW_T"
+uri = "file://artifacts/twentythree/src/assets/bag-cognac-messenger.png"
+type = "image"
+title = "06 — Cognac Leather Messenger"
+
+[[outputs]]
+id = "Lj8PgFqGd4o8QPriRKe34"
+uri = "file://artifacts/twentythree/src/assets/bag-white-gym.png"
+type = "image"
+title = "07 — White Gym Bag"
+
+[[outputs]]
+id = "r3ZLAY61O8K8NqOJo67FW"
+uri = "file://artifacts/twentythree/src/assets/bag-quilted-black.png"
+type = "image"
+title = "08 — Black Quilted Chain Bag"
+
+[[outputs]]
+id = "fXTqj3EK5AKsLZL6bFXla"
+uri = "file://artifacts/twentythree/src/assets/bag-rust-barrel.png"
+type = "image"
+title = "09 — Rust Barrel Bag"
+
+[[outputs]]
+id = "IvRb_u7Z5gW9PLuHixLwd"
+uri = "file://artifacts/twentythree/src/assets/bag-camo-duffel.png"
+type = "image"
+title = "10 — Camo Tactical Duffel"
+
+[[outputs]]
+id = "EXoFjcq9eylRncou5iB5m"
+uri = "file://artifacts/twentythree/src/assets/underwear-black-boxer.png"
+type = "image"
+title = "01 — Black Boxer Brief"
+
+[[outputs]]
+id = "wUcE2XWVFxCpsKydL1wVp"
+uri = "file://artifacts/twentythree/src/assets/underwear-grey-boxer.png"
+type = "image"
+title = "02 — Grey Boxer Brief"
+
+[[outputs]]
+id = "BjZM5EKbsH9GVUAh_pN5Y"
+uri = "file://artifacts/twentythree/src/assets/underwear-navy-boxer.png"
+type = "image"
+title = "03 — Navy Gold Boxer"
+
+[[outputs]]
+id = "jrO9mWpw2dTNhFNtvv4Ag"
+uri = "file://artifacts/twentythree/src/assets/underwear-white-boxer.png"
+type = "image"
+title = "04 — White Boxer Brief"
+
+[[outputs]]
+id = "s8-Tu1_Tp_KyNNZaKYDcC"
+uri = "file://artifacts/twentythree/src/assets/underwear-burgundy-boxer.png"
+type = "image"
+title = "05 — Burgundy Boxer"

@@ -61,6 +61,11 @@ import bagTanTote from "@/assets/bag-tan-tote.png";
 import bagBlackBackpack from "@/assets/bag-black-backpack.png";
 import bagOliveSling from "@/assets/bag-olive-sling.png";
 import bagBurgundyDuffel from "@/assets/bag-burgundy-duffel.png";
+import bagCognacMessenger from "@/assets/bag-cognac-messenger.png";
+import bagWhiteGym from "@/assets/bag-white-gym.png";
+import bagQuiltedBlack from "@/assets/bag-quilted-black.png";
+import bagRustBarrel from "@/assets/bag-rust-barrel.png";
+import bagCamoDuffel from "@/assets/bag-camo-duffel.png";
 
 // Drawstring Bags
 import drawBlackCinch from "@/assets/draw-black-cinch.png";
@@ -68,6 +73,13 @@ import drawGreenReflective from "@/assets/draw-green-reflective.png";
 import drawWhiteBold from "@/assets/draw-white-bold.png";
 import drawNavyGold from "@/assets/draw-navy-gold.png";
 import drawSandLeather from "@/assets/draw-sand-leather.png";
+
+// Underwear
+import underwearBlackBoxer from "@/assets/underwear-black-boxer.png";
+import underwearGreyBoxer from "@/assets/underwear-grey-boxer.png";
+import underwearNavyBoxer from "@/assets/underwear-navy-boxer.png";
+import underwearWhiteBoxer from "@/assets/underwear-white-boxer.png";
+import underwearBurgundyBoxer from "@/assets/underwear-burgundy-boxer.png";
 
 // Accessories
 import acc1 from "@/assets/acc-1.png";
@@ -122,6 +134,16 @@ const PRODUCTS = [
   { id: 43, name: "23 Black Backpack", price: "$245", img: bagBlackBackpack, category: "bags" },
   { id: 44, name: "23 Olive Gold Sling", price: "$175", img: bagOliveSling, category: "bags" },
   { id: 45, name: "23 Burgundy Duffel", price: "$210", img: bagBurgundyDuffel, category: "bags" },
+  { id: 51, name: "23 Cognac Messenger", price: "$255", img: bagCognacMessenger, category: "bags" },
+  { id: 52, name: "23 White Gym Bag", price: "$185", img: bagWhiteGym, category: "bags" },
+  { id: 53, name: "23 Quilted Chain Bag", price: "$295", img: bagQuiltedBlack, category: "bags" },
+  { id: 54, name: "23 Rust Barrel Bag", price: "$195", img: bagRustBarrel, category: "bags" },
+  { id: 55, name: "23 Camo Tactical Duffel", price: "$220", img: bagCamoDuffel, category: "bags" },
+  { id: 56, name: "23 Black Boxer Brief", price: "$45", img: underwearBlackBoxer, category: "underwear" },
+  { id: 57, name: "23 Grey Boxer Brief", price: "$45", img: underwearGreyBoxer, category: "underwear" },
+  { id: 58, name: "23 Navy Gold Boxer", price: "$50", img: underwearNavyBoxer, category: "underwear" },
+  { id: 59, name: "23 White Boxer Brief", price: "$45", img: underwearWhiteBoxer, category: "underwear" },
+  { id: 60, name: "23 Burgundy Boxer", price: "$45", img: underwearBurgundyBoxer, category: "underwear" },
   { id: 46, name: "23 Black Cinch", price: "$65", img: drawBlackCinch, category: "draws" },
   { id: 47, name: "23 Green Reflective", price: "$75", img: drawGreenReflective, category: "draws" },
   { id: 48, name: "23 White Bold", price: "$65", img: drawWhiteBold, category: "draws" },
@@ -176,8 +198,8 @@ const COLLECTIONS = [
     id: 6,
     name: "BAGS",
     img: collection1,
-    subtitle: "5 STYLES",
-    preview: [bagBlackDuffle, bagTanTote, bagBlackBackpack],
+    subtitle: "10 STYLES",
+    preview: [bagBlackDuffle, bagCognacMessenger, bagQuiltedBlack],
   },
   {
     id: 7,
@@ -185,6 +207,13 @@ const COLLECTIONS = [
     img: collection3,
     subtitle: "5 STYLES",
     preview: [drawBlackCinch, drawWhiteBold, drawNavyGold],
+  },
+  {
+    id: 8,
+    name: "UNDERWEAR",
+    img: collection2,
+    subtitle: "5 STYLES",
+    preview: [underwearBlackBoxer, underwearNavyBoxer, underwearWhiteBoxer],
   },
   {
     id: 5,
@@ -209,7 +238,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "accessories">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories">("all");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
 
@@ -230,6 +259,7 @@ export default function Home() {
     if (activeTab === "africa") return "AFRICAN HERITAGE";
     if (activeTab === "bags") return "BAGS";
     if (activeTab === "draws") return "DRAWSTRING BAGS";
+    if (activeTab === "underwear") return "UNDERWEAR";
     return "ACCESSORIES";
   };
 
@@ -408,11 +438,12 @@ export default function Home() {
                { key: "africa", label: "AFRICAN HERITAGE" },
                { key: "bags", label: "BAGS" },
                { key: "draws", label: "DRAWSTRING BAGS" },
+               { key: "underwear", label: "UNDERWEAR" },
                { key: "accessories", label: "ACCESSORIES" },
              ].map(({ key, label }) => (
                 <button
                    key={key}
-                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "accessories")}
+                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories")}
                    className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors whitespace-nowrap flex-shrink-0 ${
                       activeTab === key ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
                    }`}
