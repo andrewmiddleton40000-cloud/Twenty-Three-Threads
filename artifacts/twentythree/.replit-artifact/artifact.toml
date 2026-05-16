@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "23 TWENTYTHREE"
+version = "1.0.0"
+id = "artifacts/twentythree"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18834
+
+[services.development]
+run = "pnpm --filter @workspace/twentythree run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/twentythree", "run", "build" ]
+publicDir = "artifacts/twentythree/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18834"
+BASE_PATH = "/"

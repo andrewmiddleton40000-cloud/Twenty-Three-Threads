@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "I7HbL14tLbEmiN4sPeprP"
+uri = "file://artifacts/twentythree/src/assets/hero.png"
+type = "image"
+title = "Cinematic dark streetwear hero"
+
+[[generated]]
+id = "9w3wwAXCyYvHo-TiR3wTX"
+uri = "file://artifacts/twentythree/src/assets/product-1.png"
+type = "image"
+title = "Signature Hoodie product shot"
+
+[[generated]]
+id = "vCUfdYcvVg_4m5_t8g6yF"
+uri = "file://artifacts/twentythree/src/assets/product-2.png"
+type = "image"
+title = "Track Jacket product shot"
+
+[[generated]]
+id = "Jt3v-P2iJugT6QahufzYT"
+uri = "file://artifacts/twentythree/src/assets/product-3.png"
+type = "image"
+title = "Core Tee product shot"
+
+[[generated]]
+id = "Ey1plc-Sk--A32fYyV6fn"
+uri = "file://artifacts/twentythree/src/assets/collection-1.png"
+type = "image"
+title = "Apparel collection card"
+
+[[generated]]
+id = "QZG4Go_Z2aUQa6_MW3aGw"
+uri = "file://artifacts/twentythree/src/assets/collection-2.png"
+type = "image"
+title = "Accessories collection card"
+
+[[generated]]
+id = "4bJ9wABq84AUnrkIv8BjW"
+uri = "file://artifacts/twentythree/src/assets/collection-3.png"
+type = "image"
+title = "Footwear collection card"
+
+[[generated]]
+id = "Ie2RVJbpoH-h8EF0ZLlpW"
+uri = "file://artifacts/twentythree/src/assets/campaign-1.png"
+type = "image"
+title = "Lookbook campaign shot 1"
+
+[[generated]]
+id = "D-6IEH4VTiDwPm80A26Dp"
+uri = "file://artifacts/twentythree/src/assets/campaign-2.png"
+type = "image"
+title = "Lookbook campaign shot 2"
