@@ -4,6 +4,7 @@ import { ShoppingCart, Menu, X, ArrowRight, Instagram, Twitter, Plus } from "luc
 import { useCart } from "@/context/CartContext";
 import CartDrawer from "@/components/CartDrawer";
 import { SiTiktok } from "react-icons/si";
+import { Link } from "wouter";
 
 // Images
 import heroImg from "@/assets/hero.png";
@@ -13,189 +14,24 @@ import collection3 from "@/assets/collection-3.png";
 import campaign1 from "@/assets/campaign-1.png";
 import campaign2 from "@/assets/campaign-2.png";
 
-// Clothing Designs
-import designHoodieBlack from "@/assets/design-hoodie-black.png";
-import designTeeWhite from "@/assets/design-tee-white.png";
-import designJacketBlack from "@/assets/design-jacket-black.png";
-import designHoodieCream from "@/assets/design-hoodie-cream.png";
-import designShortsBlack from "@/assets/design-shorts-black.png";
-import designCrewneckGrey from "@/assets/design-crewneck-grey.png";
+import {
+  PRODUCTS, parsePriceToCents,
+  designHoodieBlack, designTeeWhite, designJacketBlack,
+  setColorblock, setDragon, setBurgundy,
+  safariKhaki, safariOlive, safariTan,
+  africanAnkara, africanKente, africanNdebele,
+  bagBlackDuffle, bagCognacMessenger, bagQuiltedBlack,
+  drawBlackCinch, drawWhiteBold, drawNavyGold,
+  underwearMenTigerBrief, underwearLadiesLaceHighwaist, underwearMenCobaltTrunks,
+  acc1, acc2, acc3, acc4, acc5,
+} from "@/data/products";
 
-// Round Neck Shirts
-import teeBlackLightning from "@/assets/tee-black-lightning.png";
-import teeWhiteStripe from "@/assets/tee-white-stripe.png";
-import teeGreenSleeve from "@/assets/tee-green-sleeve.png";
-import teeBurgundyBold from "@/assets/tee-burgundy-bold.png";
-import teeSandPanel from "@/assets/tee-sand-panel.png";
-import teeNavyGold from "@/assets/tee-navy-gold.png";
-import teeRustVarsity from "@/assets/tee-rust-varsity.png";
-import teeCharcoalOversized from "@/assets/tee-charcoal-oversized.png";
-import teeCobaltRacer from "@/assets/tee-cobalt-racer.png";
-import teePlumFoil from "@/assets/tee-plum-foil.png";
-
-// Sets
-import setColorblock from "@/assets/set-colorblock.png";
-import setDragon from "@/assets/set-dragon.png";
-import setBurgundy from "@/assets/set-burgundy.png";
-import setTech from "@/assets/set-tech.png";
-import setCreamGold from "@/assets/set-cream-gold.png";
-import setDenimDecon from "@/assets/set-denim-decon.png";
-
-// Safari Sets
-import safariKhaki from "@/assets/safari-khaki.png";
-import safariOlive from "@/assets/safari-olive.png";
-import safariTan from "@/assets/safari-tan.png";
-import safariMilitary from "@/assets/safari-military.png";
-import safariRose from "@/assets/safari-rose.png";
-import safariTobacco from "@/assets/safari-tobacco.png";
-
-// African Heritage Sets
-import africanAnkara from "@/assets/african-ankara.png";
-import africanKente from "@/assets/african-kente.png";
-import africanBogolan from "@/assets/african-bogolan.png";
-import africanNdebele from "@/assets/african-ndebele.png";
-import africanMaasai from "@/assets/african-maasai.png";
-import africanAdire from "@/assets/african-adire.png";
-
-// Bags
-import bagBlackDuffle from "@/assets/bag-black-duffle.png";
-import bagTanTote from "@/assets/bag-tan-tote.png";
-import bagBlackBackpack from "@/assets/bag-black-backpack.png";
-import bagOliveSling from "@/assets/bag-olive-sling.png";
-import bagBurgundyDuffel from "@/assets/bag-burgundy-duffel.png";
-import bagCognacMessenger from "@/assets/bag-cognac-messenger.png";
-import bagWhiteGym from "@/assets/bag-white-gym.png";
-import bagQuiltedBlack from "@/assets/bag-quilted-black.png";
-import bagRustBarrel from "@/assets/bag-rust-barrel.png";
-import bagCamoDuffel from "@/assets/bag-camo-duffel.png";
-
-// Drawstring Bags
-import drawBlackCinch from "@/assets/draw-black-cinch.png";
-import drawGreenReflective from "@/assets/draw-green-reflective.png";
-import drawWhiteBold from "@/assets/draw-white-bold.png";
-import drawNavyGold from "@/assets/draw-navy-gold.png";
-import drawSandLeather from "@/assets/draw-sand-leather.png";
-
-// Underwear — Men
-import underwearBlackBoxer from "@/assets/underwear-black-boxer.png";
-import underwearGreyBoxer from "@/assets/underwear-grey-boxer.png";
-import underwearNavyBoxer from "@/assets/underwear-navy-boxer.png";
-import underwearWhiteBoxer from "@/assets/underwear-white-boxer.png";
-import underwearBurgundyBoxer from "@/assets/underwear-burgundy-boxer.png";
-
-// Underwear — Ladies
-import underwearLadiesBlack from "@/assets/underwear-ladies-black.png";
-import underwearLadiesGrey from "@/assets/underwear-ladies-grey.png";
-import underwearLadiesBlush from "@/assets/underwear-ladies-blush.png";
-import underwearLadiesNavy from "@/assets/underwear-ladies-navy.png";
-import underwearLadiesWhite from "@/assets/underwear-ladies-white.png";
-
-// Underwear — Men Premium
-import underwearMenCobaltTrunks from "@/assets/underwear-men-cobalt-trunks.png";
-import underwearMenTigerBrief from "@/assets/underwear-men-tiger-brief.png";
-import underwearMenCamoBoxer from "@/assets/underwear-men-camo-boxer.png";
-import underwearMenGoldCompression from "@/assets/underwear-men-gold-compression.png";
-import underwearMenColorblockBrief from "@/assets/underwear-men-colorblock-brief.png";
-
-// Underwear — Ladies Premium
-import underwearLadiesLaceHighwaist from "@/assets/underwear-ladies-lace-highwaist.png";
-import underwearLadiesGreenBrazilian from "@/assets/underwear-ladies-green-brazilian.png";
-import underwearLadiesGeoHipster from "@/assets/underwear-ladies-geo-hipster.png";
-import underwearLadiesVelvetCheeky from "@/assets/underwear-ladies-velvet-cheeky.png";
-
-// Accessories
-import acc1 from "@/assets/acc-1.png";
-import acc2 from "@/assets/acc-2.png";
-import acc3 from "@/assets/acc-3.png";
-import acc4 from "@/assets/acc-4.png";
-import acc5 from "@/assets/acc-5.png";
 
 // Reference brand boards
 import brandBoard1 from "@assets/file_000000009090720aa56c51267c3bf560_1779088849205.png";
 import brandBoard2 from "@assets/file_000000002c6471f48808ad469c524d6f_1779088849258.png";
 
-function parsePriceToCents(price: string): number {
-  return parseInt(price.replace(/[$,]/g, ""), 10) * 100;
-}
-
 const NAV_LINKS = ["SHOP", "COLLECTIONS", "ABOUT", "LOOKBOOK"];
-
-const PRODUCTS = [
-  { id: 1, name: "Signature Hoodie", price: "$285", img: designHoodieBlack, category: "apparel" },
-  { id: 2, name: "Track Jacket", price: "$320", img: designJacketBlack, category: "apparel" },
-  { id: 3, name: "Core Tee", price: "$95", img: designTeeWhite, category: "apparel" },
-  { id: 4, name: "Athletic Shorts", price: "$145", img: designShortsBlack, category: "apparel" },
-  { id: 5, name: "Vintage Hoodie", price: "$265", img: designHoodieCream, category: "apparel" },
-  { id: 6, name: "Crewneck", price: "$185", img: designCrewneckGrey, category: "apparel" },
-  { id: 31, name: "23 Lightning Tee", price: "$115", img: teeBlackLightning, category: "tees" },
-  { id: 32, name: "23 Stripe Panel Tee", price: "$110", img: teeWhiteStripe, category: "tees" },
-  { id: 33, name: "23 Green Sleeve Print", price: "$120", img: teeGreenSleeve, category: "tees" },
-  { id: 34, name: "23 Burgundy Bold", price: "$115", img: teeBurgundyBold, category: "tees" },
-  { id: 35, name: "23 Sand Panel Tee", price: "$120", img: teeSandPanel, category: "tees" },
-  { id: 36, name: "23 Navy Gold Tape", price: "$130", img: teeNavyGold, category: "tees" },
-  { id: 37, name: "23 Rust Varsity", price: "$125", img: teeRustVarsity, category: "tees" },
-  { id: 38, name: "23 Charcoal Oversized", price: "$110", img: teeCharcoalOversized, category: "tees" },
-  { id: 39, name: "23 Cobalt Racer", price: "$120", img: teeCobaltRacer, category: "tees" },
-  { id: 40, name: "23 Plum Gold Foil", price: "$145", img: teePlumFoil, category: "tees" },
-  { id: 7, name: "Color Block Set", price: "$420", img: setColorblock, category: "sets" },
-  { id: 8, name: "Iridescent Dragon Set", price: "$580", img: setDragon, category: "sets" },
-  { id: 9, name: "Tonal Watermark Set", price: "$460", img: setBurgundy, category: "sets" },
-  { id: 10, name: "Techwear Set", price: "$495", img: setTech, category: "sets" },
-  { id: 11, name: "Silk Palazzo Set", price: "$640", img: setCreamGold, category: "sets" },
-  { id: 12, name: "Deconstructed Denim Set", price: "$510", img: setDenimDecon, category: "sets" },
-  { id: 19, name: "Classic Khaki Expedition", price: "$395", img: safariKhaki, category: "safari" },
-  { id: 20, name: "Olive Linen Luxury", price: "$425", img: safariOlive, category: "safari" },
-  { id: 21, name: "Heritage Tan Twill", price: "$380", img: safariTan, category: "safari" },
-  { id: 22, name: "Military Field Division", price: "$460", img: safariMilitary, category: "safari" },
-  { id: 23, name: "Desert Rose Resort", price: "$410", img: safariRose, category: "safari" },
-  { id: 24, name: "Tobacco & Ivory Varsity", price: "$440", img: safariTobacco, category: "safari" },
-  { id: 25, name: "Ankara Wax Print", price: "$455", img: africanAnkara, category: "africa" },
-  { id: 26, name: "Kente Heritage Set", price: "$490", img: africanKente, category: "africa" },
-  { id: 27, name: "Bogolan Mud Cloth", price: "$420", img: africanBogolan, category: "africa" },
-  { id: 28, name: "Ndebele Geometric", price: "$470", img: africanNdebele, category: "africa" },
-  { id: 29, name: "Maasai Shuka Plaid", price: "$435", img: africanMaasai, category: "africa" },
-  { id: 30, name: "Adire Indigo Set", price: "$445", img: africanAdire, category: "africa" },
-  { id: 41, name: "23 Black Duffle", price: "$195", img: bagBlackDuffle, category: "bags" },
-  { id: 42, name: "23 Tan Leather Tote", price: "$225", img: bagTanTote, category: "bags" },
-  { id: 43, name: "23 Black Backpack", price: "$245", img: bagBlackBackpack, category: "bags" },
-  { id: 44, name: "23 Olive Gold Sling", price: "$175", img: bagOliveSling, category: "bags" },
-  { id: 45, name: "23 Burgundy Duffel", price: "$210", img: bagBurgundyDuffel, category: "bags" },
-  { id: 51, name: "23 Cognac Messenger", price: "$255", img: bagCognacMessenger, category: "bags" },
-  { id: 52, name: "23 White Gym Bag", price: "$185", img: bagWhiteGym, category: "bags" },
-  { id: 53, name: "23 Quilted Chain Bag", price: "$295", img: bagQuiltedBlack, category: "bags" },
-  { id: 54, name: "23 Rust Barrel Bag", price: "$195", img: bagRustBarrel, category: "bags" },
-  { id: 55, name: "23 Camo Tactical Duffel", price: "$220", img: bagCamoDuffel, category: "bags" },
-  { id: 56, name: "23 Black Boxer Brief", price: "$45", img: underwearBlackBoxer, category: "underwear" },
-  { id: 57, name: "23 Grey Boxer Brief", price: "$45", img: underwearGreyBoxer, category: "underwear" },
-  { id: 58, name: "23 Navy Gold Boxer", price: "$50", img: underwearNavyBoxer, category: "underwear" },
-  { id: 59, name: "23 White Boxer Brief", price: "$45", img: underwearWhiteBoxer, category: "underwear" },
-  { id: 60, name: "23 Burgundy Boxer", price: "$45", img: underwearBurgundyBoxer, category: "underwear" },
-  { id: 61, name: "23 Ladies Black Brief", price: "$40", img: underwearLadiesBlack, category: "underwear" },
-  { id: 62, name: "23 Ladies Grey Boyshort", price: "$40", img: underwearLadiesGrey, category: "underwear" },
-  { id: 63, name: "23 Ladies Blush Brief", price: "$40", img: underwearLadiesBlush, category: "underwear" },
-  { id: 64, name: "23 Ladies Navy Gold", price: "$45", img: underwearLadiesNavy, category: "underwear" },
-  { id: 65, name: "23 Ladies White Brief", price: "$40", img: underwearLadiesWhite, category: "underwear" },
-  { id: 66, name: "23 Cobalt Trunks", price: "$55", img: underwearMenCobaltTrunks, category: "underwear" },
-  { id: 67, name: "23 Tiger Print Brief", price: "$60", img: underwearMenTigerBrief, category: "underwear" },
-  { id: 68, name: "23 Camo Boxer Shorts", price: "$65", img: underwearMenCamoBoxer, category: "underwear" },
-  { id: 69, name: "23 Gold Compression", price: "$75", img: underwearMenGoldCompression, category: "underwear" },
-  { id: 70, name: "23 Color Block Brief", price: "$55", img: underwearMenColorblockBrief, category: "underwear" },
-  { id: 71, name: "23 Lace High-Waist", price: "$55", img: underwearLadiesLaceHighwaist, category: "underwear" },
-  { id: 72, name: "23 Green Brazilian", price: "$45", img: underwearLadiesGreenBrazilian, category: "underwear" },
-  { id: 73, name: "23 Geo Hipster", price: "$50", img: underwearLadiesGeoHipster, category: "underwear" },
-  { id: 74, name: "23 Velvet Cheeky", price: "$55", img: underwearLadiesVelvetCheeky, category: "underwear" },
-  { id: 46, name: "23 Black Cinch", price: "$65", img: drawBlackCinch, category: "draws" },
-  { id: 47, name: "23 Green Reflective", price: "$75", img: drawGreenReflective, category: "draws" },
-  { id: 48, name: "23 White Bold", price: "$65", img: drawWhiteBold, category: "draws" },
-  { id: 49, name: "23 Navy Gold", price: "$80", img: drawNavyGold, category: "draws" },
-  { id: 50, name: "23 Sand & Leather", price: "$85", img: drawSandLeather, category: "draws" },
-  { id: 13, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
-  { id: 14, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
-  { id: 15, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
-  { id: 16, name: "23 Socks", price: "$35", img: acc4, category: "accessories" },
-  { id: 17, name: "23 Crossbody Bag", price: "$145", img: acc5, category: "accessories" },
-  { id: 18, name: "23 Neck Gaiter", price: "$45", img: acc4, category: "accessories" },
-];
 
 const ACCESSORIES_ITEMS = [
   { id: 1, name: "23 Cap", price: "$85", img: acc1 },
@@ -505,27 +341,30 @@ export default function Home() {
                   exit={{ opacity: 0, scale: 0.95 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <div className="group cursor-pointer">
+                  <Link href={`/product/${product.id}`} className="group cursor-pointer block">
                     <div className="relative aspect-[3/4] bg-card overflow-hidden mb-6">
                       <img
                         src={product.img}
                         alt={product.name}
                         className="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
                       />
-                      <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                      <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center gap-2">
                         <button
-                          onClick={() => addItem({ id: product.id, name: product.name, price: product.price, priceInCents: parsePriceToCents(product.price), category: product.category, img: product.img })}
-                          className="bg-primary text-black px-8 py-4 font-bold tracking-widest text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 hover:bg-white"
+                          onClick={(e) => { e.preventDefault(); e.stopPropagation(); addItem({ id: product.id, name: product.name, price: product.price, priceInCents: parsePriceToCents(product.price), category: product.category, img: product.img }); }}
+                          className="bg-primary text-black px-8 py-3 font-bold tracking-widest text-xs translate-y-4 group-hover:translate-y-0 transition-transform duration-300 hover:bg-white"
                         >
                           ADD TO CART
                         </button>
+                        <span className="text-white text-xs tracking-widest translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75 opacity-80">
+                          TAP TO VIEW DETAILS
+                        </span>
                       </div>
                     </div>
                     <div className="flex justify-between items-start">
                       <h3 className="text-lg font-bold tracking-wide uppercase">{product.name}</h3>
                       <span className="text-muted-foreground">{product.price}</span>
                     </div>
-                  </div>
+                  </Link>
                 </motion.div>
               ))}
             </AnimatePresence>
