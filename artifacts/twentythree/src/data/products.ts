@@ -149,6 +149,7 @@ const APPAREL_SIZES = ["XS", "S", "M", "L", "XL", "XXL"];
 const ONE_SIZE: string[] = [];
 
 const CATEGORY_DESCRIPTIONS: Record<string, string> = {
+  ladies: "Designed for the woman who moves on her own terms. Rare silhouettes, precision-cut construction, and fabrications built to stop the room. This is not fast fashion — these are heirlooms you wear now.",
   apparel: "Engineered for those who refuse to blend in. Premium heavyweight construction with the 23 mark woven into every detail. Designed to move, built to last.",
   tees: "Cut from premium cotton with a relaxed, confidence-first fit. Bold 23 graphics printed clean — worn hard, washed softer. The everyday piece, elevated.",
   sets: "Matched and intentional. Two-piece coordination that carries the full weight of the brand in every silhouette. Wear it as designed — together.",
@@ -163,6 +164,7 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
 };
 
 const CATEGORY_DETAILS: Record<string, string[]> = {
+  ladies: ["Premium luxury fabrication", "Precision-cut feminine silhouette", "23 × FEM signature detail", "Limited production — numbered pieces", "Gentle machine wash or dry clean"],
   apparel: ["Premium heavyweight fabric", "Relaxed oversized fit", "Reinforced seams", "Embroidered 23 branding", "Machine washable"],
   tees: ["100% premium cotton", "Relaxed fit", "Screen-printed graphic", "Pre-shrunk fabric", "Machine washable"],
   sets: ["Matching top & bottom", "Premium fabric blend", "Relaxed coordinated fit", "23 co-branding detail", "Machine washable"],
@@ -285,6 +287,21 @@ export const PRODUCTS: Product[] = [
   { id: 100, name: "23 Reflective Neck Gaiter",       price: "$65",  img: warmerGaiterBlackReflective,  category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
   { id: 101, name: "23 Charcoal Gold Ear Warmer",     price: "$55",  img: warmerEarbandCharcoalGold,    category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
   { id: 102, name: "23 Black Balaclava",              price: "$85",  img: warmerBalaclavaBlack,         category: "headwear",  description: CATEGORY_DESCRIPTIONS.headwear,  sizes: ONE_SIZE,              details: CATEGORY_DETAILS.headwear },
+
+  // ─── 23 × FEM — Women's Exclusive ────────────────────────────────────────────
+  { id: 103, name: "23 × FEM Silk Slip",             price: "$490", img: setCreamGold,                 category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 104, name: "Flare Denim Statement",           price: "$395", img: longsRippedFlareBlue,         category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 105, name: "Parachute Wide-Leg",              price: "$440", img: longsCleanParachuteSilver,    category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 106, name: "Rose Linen Power Co-ord",         price: "$515", img: safariRose,                   category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 107, name: "Adire Draped Wrap Set",           price: "$545", img: africanAdire,                 category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 108, name: "Ivory Structured Tote",           price: "$425", img: bagTanTote,                   category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("bags"),      details: CATEGORY_DETAILS.ladies },
+  { id: 109, name: "23 Quilted Mini Bag",             price: "$310", img: bagQuiltedBlack,              category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("bags"),      details: CATEGORY_DETAILS.ladies },
+  { id: 110, name: "Cobalt Racerback Crop",           price: "$155", img: teeCobaltRacer,               category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 111, name: "Plum Foil Luxe Top",              price: "$175", img: teePlumFoil,                  category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 112, name: "Lace Bodysuit",                   price: "$165", img: underwearLadiesLaceHighwaist, category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 113, name: "Velvet Cheeky Elite",             price: "$85",  img: underwearLadiesVelvetCheeky,  category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 114, name: "Tailored Wide Pant",              price: "$365", img: longsCleanTailoredGreen,      category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
+  { id: 115, name: "Ndebele Structured Set",          price: "$590", img: africanNdebele,               category: "ladies",    description: CATEGORY_DESCRIPTIONS.ladies,    sizes: getSizes("ladies"),    details: CATEGORY_DETAILS.ladies },
 ];
 
 export function getProductById(id: number): Product | undefined {

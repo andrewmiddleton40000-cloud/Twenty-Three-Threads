@@ -6,6 +6,7 @@ import { CartProvider } from "@/context/CartContext";
 import Home from "@/pages/Home";
 import Admin from "@/pages/Admin";
 import ProductDetail from "@/pages/ProductDetail";
+import Womens from "@/pages/Womens";
 import NotFound from "@/pages/not-found";
 
 const queryClient = new QueryClient();
@@ -14,6 +15,7 @@ function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/womens" component={Womens} />
       <Route path="/product/:id" component={ProductDetail} />
       <Route path="/admin" component={Admin} />
       <Route component={NotFound} />

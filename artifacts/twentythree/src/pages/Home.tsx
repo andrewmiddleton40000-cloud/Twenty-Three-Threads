@@ -36,6 +36,7 @@ import brandBoard1 from "@assets/file_000000009090720aa56c51267c3bf560_177908884
 import brandBoard2 from "@assets/file_000000002c6471f48808ad469c524d6f_1779088849258.png";
 
 const NAV_LINKS = ["SHOP", "COLLECTIONS", "ABOUT", "LOOKBOOK"];
+const WOMEN_LINK = "WOMEN";
 
 const ACCESSORIES_ITEMS = [
   { id: 1, name: "23 Cap", price: "$85", img: acc1 },
@@ -193,6 +194,12 @@ export default function Home() {
                 {link}
               </a>
             ))}
+            <Link
+              href="/womens"
+              className="text-sm font-black tracking-widest text-primary border border-primary px-3 py-1 hover:bg-primary hover:text-black transition-all duration-300"
+            >
+              {WOMEN_LINK}
+            </Link>
           </div>
 
           <div className="flex items-center justify-end gap-6 flex-1">
@@ -224,6 +231,19 @@ export default function Home() {
               <X size={32} />
             </button>
             <div className="flex flex-col items-center gap-8">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0 }}
+              >
+                <Link
+                  href="/womens"
+                  onClick={() => setIsMenuOpen(false)}
+                  className="text-4xl font-display font-black tracking-tighter text-primary hover:text-primary/80 transition-colors"
+                >
+                  WOMEN
+                </Link>
+              </motion.div>
               {NAV_LINKS.map((link, i) => (
                 <motion.a
                   key={link}
