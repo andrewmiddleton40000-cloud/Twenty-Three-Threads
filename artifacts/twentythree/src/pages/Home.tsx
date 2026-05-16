@@ -19,6 +19,18 @@ import designHoodieCream from "@/assets/design-hoodie-cream.png";
 import designShortsBlack from "@/assets/design-shorts-black.png";
 import designCrewneckGrey from "@/assets/design-crewneck-grey.png";
 
+// Round Neck Shirts
+import teeBlack23 from "@/assets/tee-black-23.png";
+import teeWhite23 from "@/assets/tee-white-23.png";
+import teeForestGreen from "@/assets/tee-forest-green.png";
+import teeBurgundy from "@/assets/tee-burgundy.png";
+import teeSlateGrey from "@/assets/tee-slate-grey.png";
+import teeSandBeige from "@/assets/tee-sand-beige.png";
+import teeNavy from "@/assets/tee-navy.png";
+import teeRustOrange from "@/assets/tee-rust-orange.png";
+import teeTiedyeCream from "@/assets/tee-tiedye-cream.png";
+import teeLavender from "@/assets/tee-lavender.png";
+
 // Sets
 import setColorblock from "@/assets/set-colorblock.png";
 import setDragon from "@/assets/set-dragon.png";
@@ -63,6 +75,16 @@ const PRODUCTS = [
   { id: 4, name: "Athletic Shorts", price: "$145", img: designShortsBlack, category: "apparel" },
   { id: 5, name: "Vintage Hoodie", price: "$265", img: designHoodieCream, category: "apparel" },
   { id: 6, name: "Crewneck", price: "$185", img: designCrewneckGrey, category: "apparel" },
+  { id: 31, name: "23 Signature Black Tee", price: "$95", img: teeBlack23, category: "tees" },
+  { id: 32, name: "23 Clean White Tee", price: "$95", img: teeWhite23, category: "tees" },
+  { id: 33, name: "Forest Green Tee", price: "$95", img: teeForestGreen, category: "tees" },
+  { id: 34, name: "Washed Burgundy Tee", price: "$105", img: teeBurgundy, category: "tees" },
+  { id: 35, name: "Slate Grey Tee", price: "$95", img: teeSlateGrey, category: "tees" },
+  { id: 36, name: "Sand Beige Tee", price: "$95", img: teeSandBeige, category: "tees" },
+  { id: 37, name: "Navy Gold Tee", price: "$115", img: teeNavy, category: "tees" },
+  { id: 38, name: "Rust Orange Tee", price: "$95", img: teeRustOrange, category: "tees" },
+  { id: 39, name: "Tie-Dye Cream Tee", price: "$125", img: teeTiedyeCream, category: "tees" },
+  { id: 40, name: "Lavender Tee", price: "$95", img: teeLavender, category: "tees" },
   { id: 7, name: "Color Block Set", price: "$420", img: setColorblock, category: "sets" },
   { id: 8, name: "Iridescent Dragon Set", price: "$580", img: setDragon, category: "sets" },
   { id: 9, name: "Tonal Watermark Set", price: "$460", img: setBurgundy, category: "sets" },
@@ -149,7 +171,7 @@ const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "sets" | "safari" | "africa" | "accessories">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "accessories">("all");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
 
@@ -164,6 +186,7 @@ export default function Home() {
   const getSectionTitle = () => {
     if (activeTab === "all") return "FULL COLLECTION";
     if (activeTab === "apparel") return "APPAREL";
+    if (activeTab === "tees") return "ROUND NECK TEES";
     if (activeTab === "sets") return "SETS";
     if (activeTab === "safari") return "SAFARI";
     if (activeTab === "africa") return "AFRICAN HERITAGE";
@@ -339,6 +362,7 @@ export default function Home() {
              {[
                { key: "all", label: "ALL" },
                { key: "apparel", label: "APPAREL" },
+               { key: "tees", label: "ROUND NECK TEES" },
                { key: "sets", label: "SETS" },
                { key: "safari", label: "SAFARI" },
                { key: "africa", label: "AFRICAN HERITAGE" },
@@ -346,7 +370,7 @@ export default function Home() {
              ].map(({ key, label }) => (
                 <button
                    key={key}
-                   onClick={() => setActiveTab(key as "all" | "apparel" | "sets" | "safari" | "africa" | "accessories")}
+                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "accessories")}
                    className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors whitespace-nowrap flex-shrink-0 ${
                       activeTab === key ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
                    }`}

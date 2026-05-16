@@ -228,6 +228,66 @@ uri = "file://artifacts/twentythree/src/assets/african-adire.png"
 type = "image"
 title = "adire indigo tie dye yoruba shirt trouser set"
 
+[[generated]]
+id = "SzTbddxK1n1htzydrRaIK"
+uri = "file://artifacts/twentythree/src/assets/tee-black-23.png"
+type = "image"
+title = "black 23 logo tee"
+
+[[generated]]
+id = "6TEIxKPZwK1A_Wn-W4HrR"
+uri = "file://artifacts/twentythree/src/assets/tee-white-23.png"
+type = "image"
+title = "white 23 logo tee"
+
+[[generated]]
+id = "uqF7AbckAHd5NiLBQy-_1"
+uri = "file://artifacts/twentythree/src/assets/tee-forest-green.png"
+type = "image"
+title = "forest green tee"
+
+[[generated]]
+id = "ByEsdqZv9ppDUWZdWck8z"
+uri = "file://artifacts/twentythree/src/assets/tee-burgundy.png"
+type = "image"
+title = "burgundy washed tee"
+
+[[generated]]
+id = "TlhCAXLE-O9W7cAKs7fs1"
+uri = "file://artifacts/twentythree/src/assets/tee-slate-grey.png"
+type = "image"
+title = "slate grey tee"
+
+[[generated]]
+id = "8OoKIXkbXjfatz_xyni-5"
+uri = "file://artifacts/twentythree/src/assets/tee-sand-beige.png"
+type = "image"
+title = "sand beige tee"
+
+[[generated]]
+id = "R0YRUUMxYviBNrpOzTfLW"
+uri = "file://artifacts/twentythree/src/assets/tee-navy.png"
+type = "image"
+title = "navy gold tee"
+
+[[generated]]
+id = "mtwxlVKOxIO61amonHNcX"
+uri = "file://artifacts/twentythree/src/assets/tee-rust-orange.png"
+type = "image"
+title = "rust orange tee"
+
+[[generated]]
+id = "DcIOxtbQPQhQvDGJxl0re"
+uri = "file://artifacts/twentythree/src/assets/tee-tiedye-cream.png"
+type = "image"
+title = "cream tiedye tee"
+
+[[generated]]
+id = "80q7lWiPEiXz8VXaU7U-K"
+uri = "file://artifacts/twentythree/src/assets/tee-lavender.png"
+type = "image"
+title = "lavender purple tee"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
