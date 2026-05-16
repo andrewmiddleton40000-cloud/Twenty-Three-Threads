@@ -551,3 +551,63 @@ id = "VQd0plgYadNx0Q6OG_MLU"
 uri = "file://artifacts/twentythree/src/assets/african-adire.png"
 type = "image"
 title = "06 — Adire Indigo Tie-Dye (Deep Indigo & White)"
+
+[[outputs]]
+id = "eGTLhBc0xKG_IGm-1cV8U"
+uri = "file://attached_assets/preview-bag-1.png"
+type = "image"
+title = "01 — Black Duffle Bag"
+
+[[outputs]]
+id = "BzMbMB14hEifL26oWajzA"
+uri = "file://attached_assets/preview-bag-2.png"
+type = "image"
+title = "02 — Tan Leather Tote"
+
+[[outputs]]
+id = "IAszipq1X1W7m6LP7Rwvu"
+uri = "file://attached_assets/preview-bag-3.png"
+type = "image"
+title = "03 — Black Backpack"
+
+[[outputs]]
+id = "KF6y5zzsFAGWHygCr0FxD"
+uri = "file://attached_assets/preview-bag-4.png"
+type = "image"
+title = "04 — Olive Gold Sling"
+
+[[outputs]]
+id = "4PPt9JeSEjPfLFa4yutB-"
+uri = "file://attached_assets/preview-bag-5.png"
+type = "image"
+title = "05 — Burgundy Canvas Duffel"
+
+[[outputs]]
+id = "4oZg7o3Zs9TLk9IGB2qXu"
+uri = "file://attached_assets/preview-draw-1.png"
+type = "image"
+title = "06 — Black Cinch Drawstring"
+
+[[outputs]]
+id = "tAL_s4xmib48LZarUBt56"
+uri = "file://attached_assets/preview-draw-2.png"
+type = "image"
+title = "07 — Green Reflective Drawstring"
+
+[[outputs]]
+id = "bDmWmPbua_76vjHGZ9LKr"
+uri = "file://attached_assets/preview-draw-3.png"
+type = "image"
+title = "08 — White Bold 23 Drawstring"
+
+[[outputs]]
+id = "fMEsmYGCoHN-Zz7_nlLPN"
+uri = "file://attached_assets/preview-draw-4.png"
+type = "image"
+title = "09 — Navy Gold Drawstring"
+
+[[outputs]]
+id = "opF9eMpJrkuXe-dDnXrxe"
+uri = "file://attached_assets/preview-draw-5.png"
+type = "image"
+title = "10 — Sand & Leather Drawstring"
