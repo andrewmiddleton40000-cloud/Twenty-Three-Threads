@@ -5,14 +5,19 @@ import { SiTiktok } from "react-icons/si";
 
 // Images
 import heroImg from "@/assets/hero.png";
-import product1 from "@/assets/product-1.png";
-import product2 from "@/assets/product-2.png";
-import product3 from "@/assets/product-3.png";
 import collection1 from "@/assets/collection-1.png";
 import collection2 from "@/assets/collection-2.png";
 import collection3 from "@/assets/collection-3.png";
 import campaign1 from "@/assets/campaign-1.png";
 import campaign2 from "@/assets/campaign-2.png";
+
+// Clothing Designs
+import designHoodieBlack from "@/assets/design-hoodie-black.png";
+import designTeeWhite from "@/assets/design-tee-white.png";
+import designJacketBlack from "@/assets/design-jacket-black.png";
+import designHoodieCream from "@/assets/design-hoodie-cream.png";
+import designShortsBlack from "@/assets/design-shorts-black.png";
+import designCrewneckGrey from "@/assets/design-crewneck-grey.png";
 
 // Accessories
 import acc1 from "@/assets/acc-1.png";
@@ -28,16 +33,18 @@ import brandBoard2 from "@assets/file_000000002c6471f48808ad469c524d6f_177908884
 const NAV_LINKS = ["SHOP", "COLLECTIONS", "ABOUT", "LOOKBOOK"];
 
 const PRODUCTS = [
-  { id: 1, name: "Signature Hoodie", price: "$285", img: product1, category: "apparel" },
-  { id: 2, name: "Track Jacket", price: "$320", img: product2, category: "apparel" },
-  { id: 3, name: "Core Tee", price: "$95", img: product3, category: "apparel" },
-  { id: 4, name: "Athletic Shorts", price: "$145", img: product1, category: "apparel" },
-  { id: 5, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
-  { id: 6, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
-  { id: 7, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
-  { id: 8, name: "23 Socks", price: "$35", img: acc4, category: "accessories" },
-  { id: 9, name: "23 Crossbody Bag", price: "$145", img: acc5, category: "accessories" },
-  { id: 10, name: "23 Neck Gaiter", price: "$45", img: acc4, category: "accessories" },
+  { id: 1, name: "Signature Hoodie", price: "$285", img: designHoodieBlack, category: "apparel" },
+  { id: 2, name: "Track Jacket", price: "$320", img: designJacketBlack, category: "apparel" },
+  { id: 3, name: "Core Tee", price: "$95", img: designTeeWhite, category: "apparel" },
+  { id: 4, name: "Athletic Shorts", price: "$145", img: designShortsBlack, category: "apparel" },
+  { id: 5, name: "Vintage Hoodie", price: "$265", img: designHoodieCream, category: "apparel" },
+  { id: 6, name: "Crewneck", price: "$185", img: designCrewneckGrey, category: "apparel" },
+  { id: 7, name: "23 Cap", price: "$85", img: acc1, category: "accessories" },
+  { id: 8, name: "23 Beanie", price: "$65", img: acc2, category: "accessories" },
+  { id: 9, name: "23 Duffle Bag", price: "$195", img: acc3, category: "accessories" },
+  { id: 10, name: "23 Socks", price: "$35", img: acc4, category: "accessories" },
+  { id: 11, name: "23 Crossbody Bag", price: "$145", img: acc5, category: "accessories" },
+  { id: 12, name: "23 Neck Gaiter", price: "$45", img: acc4, category: "accessories" },
 ];
 
 const ACCESSORIES_ITEMS = [
@@ -49,9 +56,27 @@ const ACCESSORIES_ITEMS = [
 ];
 
 const COLLECTIONS = [
-  { id: 1, name: "APPAREL", img: collection1 },
-  { id: 2, name: "ACCESSORIES", img: collection2, subtitle: "8 PIECES" },
-  { id: 3, name: "FOOTWEAR", img: collection3 },
+  {
+    id: 1,
+    name: "APPAREL",
+    img: collection1,
+    subtitle: "6 PIECES",
+    preview: [designHoodieBlack, designTeeWhite, designJacketBlack],
+  },
+  {
+    id: 2,
+    name: "ACCESSORIES",
+    img: collection2,
+    subtitle: "8 PIECES",
+    preview: [acc1, acc2, acc3],
+  },
+  {
+    id: 3,
+    name: "FOOTWEAR",
+    img: collection3,
+    subtitle: "COMING SOON",
+    preview: [],
+  },
 ];
 
 const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => (
@@ -370,26 +395,63 @@ export default function Home() {
       <section id="collections" className="py-32 bg-background">
         <div className="container mx-auto px-6 lg:px-12">
           <FadeIn>
+            <div className="flex items-end justify-between mb-16">
+              <h2 className="text-5xl lg:text-7xl font-display font-black tracking-tighter">
+                COLLECTIONS
+              </h2>
+              <p className="hidden md:block text-xs tracking-[0.3em] text-muted-foreground font-bold pb-2">
+                SS 2025
+              </p>
+            </div>
+          </FadeIn>
+          <FadeIn delay={0.1}>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-              {COLLECTIONS.map((collection, i) => (
-                <div key={collection.id} className="relative aspect-[4/5] group overflow-hidden bg-card">
+              {COLLECTIONS.map((collection) => (
+                <div key={collection.id} className="relative aspect-[4/5] group overflow-hidden bg-card cursor-pointer">
+                  {/* Background image */}
                   <img
                     src={collection.img}
                     alt={collection.name}
-                    className="object-cover w-full h-full opacity-60 transition-transform duration-1000 group-hover:scale-110 group-hover:opacity-40"
+                    className="object-cover w-full h-full opacity-60 transition-all duration-1000 group-hover:scale-110 group-hover:opacity-20"
                   />
-                  <div className="absolute inset-0 flex flex-col items-center justify-center p-8 text-center">
-                    <h3 className="text-4xl font-display font-black tracking-tighter mb-4 group-hover:text-primary transition-colors">
-                      {collection.name}
-                    </h3>
-                    {collection.subtitle && (
-                       <p className="opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 delay-75 text-xs tracking-widest font-bold text-muted-foreground mb-4">
-                         {collection.subtitle}
-                       </p>
-                    )}
-                    <span className="opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 border-b border-white pb-1 text-sm tracking-widest font-bold">
-                      EXPLORE
-                    </span>
+
+                  {/* Preview thumbnails — slide up on hover */}
+                  {collection.preview.length > 0 && (
+                    <div className="absolute inset-x-0 bottom-0 h-2/3 flex gap-2 px-4 pb-4 items-end opacity-0 translate-y-6 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]">
+                      {collection.preview.map((src, pi) => (
+                        <div
+                          key={pi}
+                          className="flex-1 aspect-[3/4] overflow-hidden bg-card/80 border border-white/10"
+                          style={{ transitionDelay: `${pi * 60}ms` }}
+                        >
+                          <img
+                            src={src}
+                            alt=""
+                            className="object-cover w-full h-full opacity-90 scale-110 group-hover:scale-100 transition-transform duration-700"
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  )}
+
+                  {/* Text overlay */}
+                  <div className="absolute inset-0 flex flex-col justify-between p-8">
+                    <div className="flex justify-between items-start">
+                      <span className="text-xs tracking-widest font-bold text-white/50">
+                        {collection.subtitle}
+                      </span>
+                      <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-500 w-8 h-8 border border-white/30 flex items-center justify-center">
+                        <ArrowRight size={14} />
+                      </span>
+                    </div>
+                    <div>
+                      <h3 className="text-4xl font-display font-black tracking-tighter group-hover:text-primary transition-colors duration-300 mb-3">
+                        {collection.name}
+                      </h3>
+                      <span className="opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500 inline-block border-b border-white pb-1 text-xs tracking-widest font-bold">
+                        EXPLORE COLLECTION
+                      </span>
+                    </div>
                   </div>
                 </div>
               ))}
