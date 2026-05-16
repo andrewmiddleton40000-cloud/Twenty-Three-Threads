@@ -74,12 +74,19 @@ import drawWhiteBold from "@/assets/draw-white-bold.png";
 import drawNavyGold from "@/assets/draw-navy-gold.png";
 import drawSandLeather from "@/assets/draw-sand-leather.png";
 
-// Underwear
+// Underwear — Men
 import underwearBlackBoxer from "@/assets/underwear-black-boxer.png";
 import underwearGreyBoxer from "@/assets/underwear-grey-boxer.png";
 import underwearNavyBoxer from "@/assets/underwear-navy-boxer.png";
 import underwearWhiteBoxer from "@/assets/underwear-white-boxer.png";
 import underwearBurgundyBoxer from "@/assets/underwear-burgundy-boxer.png";
+
+// Underwear — Ladies
+import underwearLadiesBlack from "@/assets/underwear-ladies-black.png";
+import underwearLadiesGrey from "@/assets/underwear-ladies-grey.png";
+import underwearLadiesBlush from "@/assets/underwear-ladies-blush.png";
+import underwearLadiesNavy from "@/assets/underwear-ladies-navy.png";
+import underwearLadiesWhite from "@/assets/underwear-ladies-white.png";
 
 // Accessories
 import acc1 from "@/assets/acc-1.png";
@@ -144,6 +151,11 @@ const PRODUCTS = [
   { id: 58, name: "23 Navy Gold Boxer", price: "$50", img: underwearNavyBoxer, category: "underwear" },
   { id: 59, name: "23 White Boxer Brief", price: "$45", img: underwearWhiteBoxer, category: "underwear" },
   { id: 60, name: "23 Burgundy Boxer", price: "$45", img: underwearBurgundyBoxer, category: "underwear" },
+  { id: 61, name: "23 Ladies Black Brief", price: "$40", img: underwearLadiesBlack, category: "underwear" },
+  { id: 62, name: "23 Ladies Grey Boyshort", price: "$40", img: underwearLadiesGrey, category: "underwear" },
+  { id: 63, name: "23 Ladies Blush Brief", price: "$40", img: underwearLadiesBlush, category: "underwear" },
+  { id: 64, name: "23 Ladies Navy Gold", price: "$45", img: underwearLadiesNavy, category: "underwear" },
+  { id: 65, name: "23 Ladies White Brief", price: "$40", img: underwearLadiesWhite, category: "underwear" },
   { id: 46, name: "23 Black Cinch", price: "$65", img: drawBlackCinch, category: "draws" },
   { id: 47, name: "23 Green Reflective", price: "$75", img: drawGreenReflective, category: "draws" },
   { id: 48, name: "23 White Bold", price: "$65", img: drawWhiteBold, category: "draws" },
@@ -212,8 +224,8 @@ const COLLECTIONS = [
     id: 8,
     name: "UNDERWEAR",
     img: collection2,
-    subtitle: "5 STYLES",
-    preview: [underwearBlackBoxer, underwearNavyBoxer, underwearWhiteBoxer],
+    subtitle: "10 STYLES — MEN & LADIES",
+    preview: [underwearBlackBoxer, underwearLadiesBlush, underwearNavyBoxer],
   },
   {
     id: 5,

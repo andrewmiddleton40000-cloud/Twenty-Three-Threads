@@ -468,6 +468,36 @@ uri = "file://artifacts/twentythree/src/assets/underwear-burgundy-boxer.png"
 type = "image"
 title = "burgundy boxer briefs 23"
 
+[[generated]]
+id = "q7JuFJbUJyJ5jIGpPrLOt"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-black.png"
+type = "image"
+title = "ladies black bikini brief 23"
+
+[[generated]]
+id = "Oem69IyPf4oTU3zVodHsU"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-grey.png"
+type = "image"
+title = "ladies grey boyshort 23"
+
+[[generated]]
+id = "s_ilEMt1A3HuM4eqoAKuS"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-blush.png"
+type = "image"
+title = "ladies blush pink brief 23"
+
+[[generated]]
+id = "8G4_8iuvYPGSon_dIn77i"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-navy.png"
+type = "image"
+title = "ladies navy gold boyshort 23"
+
+[[generated]]
+id = "JV6jD_tRYZsu5WHlQn_2A"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-white.png"
+type = "image"
+title = "ladies white brief 23"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -731,3 +761,33 @@ id = "s8-Tu1_Tp_KyNNZaKYDcC"
 uri = "file://artifacts/twentythree/src/assets/underwear-burgundy-boxer.png"
 type = "image"
 title = "Underwear 05 — Burgundy Boxer · $45"
+
+[[outputs]]
+id = "_gTWdX-TD4STL7Tq11jMM"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-black.png"
+type = "image"
+title = "Ladies 01 — Black Brief · $40"
+
+[[outputs]]
+id = "YZT72OpRG2vxzqJnPnkQV"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-grey.png"
+type = "image"
+title = "Ladies 02 — Grey Boyshort · $40"
+
+[[outputs]]
+id = "z_KEI7VOGPzEARNXB9J27"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-blush.png"
+type = "image"
+title = "Ladies 03 — Blush Pink Brief · $40"
+
+[[outputs]]
+id = "r4RZBOw-CRl1dD3YVM0jW"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-navy.png"
+type = "image"
+title = "Ladies 04 — Navy Gold Boyshort · $45"
+
+[[outputs]]
+id = "3m8zm0SLafLlO3VYJAlo0"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-white.png"
+type = "image"
+title = "Ladies 05 — White Brief · $40"
