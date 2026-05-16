@@ -120,6 +120,42 @@ uri = "file://artifacts/twentythree/src/assets/design-crewneck-grey.png"
 type = "image"
 title = "grey crewneck 23"
 
+[[generated]]
+id = "YIFaSMWJyNOODt6ltvjbo"
+uri = "file://artifacts/twentythree/src/assets/set-colorblock.png"
+type = "image"
+title = "black cream colorblock shirt trouser set"
+
+[[generated]]
+id = "W7BsBFGS8OFy1DNScwkMb"
+uri = "file://artifacts/twentythree/src/assets/set-dragon.png"
+type = "image"
+title = "black iridescent dragon shirt trouser set"
+
+[[generated]]
+id = "zm2hNUZk7HGaUCYvVde5T"
+uri = "file://artifacts/twentythree/src/assets/set-burgundy.png"
+type = "image"
+title = "burgundy ivory matching set shirt trousers"
+
+[[generated]]
+id = "CXo1w_BTsdy8qAWwcdN5s"
+uri = "file://artifacts/twentythree/src/assets/set-tech.png"
+type = "image"
+title = "neon techwear matching shirt cargo trousers"
+
+[[generated]]
+id = "XVColn7Nm3TC4p0jY2OpB"
+uri = "file://artifacts/twentythree/src/assets/set-cream-gold.png"
+type = "image"
+title = "cream gold luxury silk matching set"
+
+[[generated]]
+id = "McyqqANoU-LEiR99v9M0m"
+uri = "file://artifacts/twentythree/src/assets/set-denim-decon.png"
+type = "image"
+title = "deconstructed denim oversized shirt trouser set"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -155,3 +191,39 @@ id = "6gU7qsyFrLL6QWlMyjX9s"
 uri = "file://artifacts/twentythree/src/assets/design-crewneck-grey.png"
 type = "image"
 title = "Crewneck — Charcoal Grey"
+
+[[outputs]]
+id = "SGvH6dEkMb0hOMLA4pWPu"
+uri = "file://artifacts/twentythree/src/assets/set-colorblock.png"
+type = "image"
+title = "Set 01 — Color Block (Black & Cream)"
+
+[[outputs]]
+id = "KTvcG7VWhqzttMwl_0jZo"
+uri = "file://artifacts/twentythree/src/assets/set-dragon.png"
+type = "image"
+title = "Set 02 — Iridescent Dragon (Black Silver)"
+
+[[outputs]]
+id = "YqZNufpmQfMWX2qN0s99z"
+uri = "file://artifacts/twentythree/src/assets/set-burgundy.png"
+type = "image"
+title = "Set 03 — Tonal Watermark (Burgundy & Ivory)"
+
+[[outputs]]
+id = "fG0eK4FgqJkd5uQ-Dn49F"
+uri = "file://artifacts/twentythree/src/assets/set-tech.png"
+type = "image"
+title = "Set 04 — Techwear (Black & Neon Lime)"
+
+[[outputs]]
+id = "nIdTxwzUzeTDiNwUWt5SN"
+uri = "file://artifacts/twentythree/src/assets/set-cream-gold.png"
+type = "image"
+title = "Set 05 — Silk Palazzo (Cream & Gold)"
+
+[[outputs]]
+id = "NLtHYc-WU_qIoDJyqhoyz"
+uri = "file://artifacts/twentythree/src/assets/set-denim-decon.png"
+type = "image"
+title = "Set 06 — Deconstructed Denim (Charcoal & White)"
