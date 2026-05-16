@@ -1,4 +1,23 @@
 // ─── Product Images ───────────────────────────────────────────────────────────
+import shortsRippedCharcoal from "@/assets/shorts-ripped-charcoal.png";
+import shortsCleanOlive from "@/assets/shorts-clean-olive.png";
+import shortsRippedAcid from "@/assets/shorts-ripped-acid.png";
+import shortsCleanBlackLime from "@/assets/shorts-clean-black-lime.png";
+import longsRippedIndigo from "@/assets/longs-ripped-indigo.png";
+import longsCleanWideBlack from "@/assets/longs-clean-wide-black.png";
+import longsRippedGreyWide from "@/assets/longs-ripped-grey-wide.png";
+import longsCleanBurgundyJogger from "@/assets/longs-clean-burgundy-jogger.png";
+import shortsRippedBleachedWhite from "@/assets/shorts-ripped-bleached-white.png";
+import shortsRippedBikerBlackGold from "@/assets/shorts-ripped-biker-black-gold.png";
+import shortsCleanLinenSand from "@/assets/shorts-clean-linen-sand.png";
+import shortsCleanCamoMilitary from "@/assets/shorts-clean-camo-military.png";
+import longsRippedBlackSkinny from "@/assets/longs-ripped-black-skinny.png";
+import longsRippedFlareBlue from "@/assets/longs-ripped-flare-blue.png";
+import longsCleanTrackCobalt from "@/assets/longs-clean-track-cobalt.png";
+import longsCleanTailoredGreen from "@/assets/longs-clean-tailored-green.png";
+import shortsRippedRustAsymmetric from "@/assets/shorts-ripped-rust-asymmetric.png";
+import longsCleanParachuteSilver from "@/assets/longs-clean-parachute-silver.png";
+
 import designHoodieBlack from "@/assets/design-hoodie-black.png";
 import designTeeWhite from "@/assets/design-tee-white.png";
 import designJacketBlack from "@/assets/design-jacket-black.png";
@@ -92,6 +111,11 @@ export {
   drawBlackCinch, drawGreenReflective, drawWhiteBold, drawNavyGold, drawSandLeather,
   underwearMenTigerBrief, underwearLadiesLaceHighwaist, underwearMenCobaltTrunks,
   acc1, acc2, acc3, acc4, acc5,
+  shortsRippedCharcoal, shortsCleanOlive, shortsRippedAcid, shortsCleanBlackLime,
+  longsRippedIndigo, longsCleanWideBlack, longsRippedGreyWide, longsCleanBurgundyJogger,
+  shortsRippedBleachedWhite, shortsRippedBikerBlackGold, shortsCleanLinenSand, shortsCleanCamoMilitary,
+  longsRippedBlackSkinny, longsRippedFlareBlue, longsCleanTrackCobalt, longsCleanTailoredGreen,
+  shortsRippedRustAsymmetric, longsCleanParachuteSilver,
 };
 
 // ─── Types ────────────────────────────────────────────────────────────────────
@@ -120,6 +144,7 @@ const CATEGORY_DESCRIPTIONS: Record<string, string> = {
   draws: "Lightweight. Versatile. Unmistakably 23. The drawstring bag rethought — premium canvas, clean branding, made to go wherever you go.",
   underwear: "The foundation of the outfit. Premium fabrics with precision-cut construction and a fit that holds. 23 quality from the ground up, before the first layer.",
   accessories: "The final detail that completes the look. Every accessory is crafted to the same 23 standard — no filler, no compromise.",
+  bottoms: "Cut to move, built to last. From ripped denim to clean-cut cargo, the 23 bottoms collection covers every register — distressed edge, tailored precision, and everything in between.",
 };
 
 const CATEGORY_DETAILS: Record<string, string[]> = {
@@ -132,6 +157,7 @@ const CATEGORY_DETAILS: Record<string, string[]> = {
   draws: ["Premium canvas construction", "Adjustable drawstring", "Internal zip pocket", "23 print detail", "Machine washable"],
   underwear: ["Premium modal-cotton blend", "No-roll waistband", "Tagless comfort cut", "23 branded waistband", "Machine washable"],
   accessories: ["Premium construction", "23 brand detail", "Adjustable fit", "Durable materials", "Spot clean"],
+  bottoms: ["Premium denim or technical fabric", "23 signature branding", "Reinforced stitching", "Available in ripped & clean", "Machine washable"],
 };
 
 function getSizes(category: string): string[] {
@@ -215,6 +241,24 @@ export const PRODUCTS: Product[] = [
   { id: 16, name: "23 Socks",                  price: "$35",  img: acc4,                       category: "accessories",description: CATEGORY_DESCRIPTIONS.accessories,sizes: getSizes("accessories"),details: CATEGORY_DETAILS.accessories },
   { id: 17, name: "23 Crossbody Bag",          price: "$145", img: acc5,                       category: "accessories",description: CATEGORY_DESCRIPTIONS.accessories,sizes: getSizes("accessories"),details: CATEGORY_DETAILS.accessories },
   { id: 18, name: "23 Neck Gaiter",            price: "$45",  img: acc4,                       category: "accessories",description: CATEGORY_DESCRIPTIONS.accessories,sizes: getSizes("accessories"),details: CATEGORY_DETAILS.accessories },
+  { id: 75, name: "23 Ripped Charcoal Shorts",       price: "$175", img: shortsRippedCharcoal,        category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 76, name: "23 Olive Cargo Shorts",            price: "$165", img: shortsCleanOlive,            category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 77, name: "23 Acid Wash Ripped Shorts",       price: "$185", img: shortsRippedAcid,            category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 78, name: "23 Black Lime Shorts",             price: "$155", img: shortsCleanBlackLime,        category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 79, name: "23 Ripped Indigo Slim Jeans",      price: "$225", img: longsRippedIndigo,           category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 80, name: "23 Wide Leg Black Pants",          price: "$235", img: longsCleanWideBlack,         category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 81, name: "23 Ripped Grey Wide Leg",          price: "$215", img: longsRippedGreyWide,         category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 82, name: "23 Burgundy Jogger",               price: "$195", img: longsCleanBurgundyJogger,    category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 83, name: "23 Bleached Ripped Shorts",        price: "$185", img: shortsRippedBleachedWhite,   category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 84, name: "23 Biker Ripped Shorts",           price: "$195", img: shortsRippedBikerBlackGold,  category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 85, name: "23 Linen Sand Shorts",             price: "$155", img: shortsCleanLinenSand,        category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 86, name: "23 Camo Military Shorts",          price: "$165", img: shortsCleanCamoMilitary,     category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 87, name: "23 Ripped Black Skinny Jeans",     price: "$235", img: longsRippedBlackSkinny,      category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 88, name: "23 Ripped Flare Jeans",            price: "$225", img: longsRippedFlareBlue,        category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 89, name: "23 Cobalt Track Pants",            price: "$205", img: longsCleanTrackCobalt,       category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 90, name: "23 Tailored Forest Green Pants",   price: "$245", img: longsCleanTailoredGreen,     category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 91, name: "23 Rust Asymmetric Shorts",        price: "$195", img: shortsRippedRustAsymmetric,  category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
+  { id: 92, name: "23 Silver Parachute Cargo Pants",  price: "$255", img: longsCleanParachuteSilver,   category: "bottoms", description: CATEGORY_DESCRIPTIONS.bottoms, sizes: getSizes("bottoms"), details: CATEGORY_DETAILS.bottoms },
 ];
 
 export function getProductById(id: number): Product | undefined {

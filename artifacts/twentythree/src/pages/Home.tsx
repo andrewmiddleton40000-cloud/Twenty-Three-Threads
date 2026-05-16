@@ -24,6 +24,8 @@ import {
   drawBlackCinch, drawWhiteBold, drawNavyGold,
   underwearMenTigerBrief, underwearLadiesLaceHighwaist, underwearMenCobaltTrunks,
   acc1, acc2, acc3, acc4, acc5,
+  shortsRippedCharcoal, shortsCleanOlive, longsRippedIndigo,
+  longsCleanWideBlack, shortsRippedBleachedWhite, longsCleanTrackCobalt,
 } from "@/data/products";
 
 
@@ -98,6 +100,13 @@ const COLLECTIONS = [
     subtitle: "8 PIECES",
     preview: [acc1, acc2, acc3],
   },
+  {
+    id: 9,
+    name: "BOTTOMS",
+    img: collection1,
+    subtitle: "18 STYLES — SHORTS & LONGS · RIPPED & CLEAN",
+    preview: [shortsRippedCharcoal, longsRippedIndigo, longsCleanTrackCobalt],
+  },
 ];
 
 const FadeIn = ({ children, delay = 0 }: { children: React.ReactNode; delay?: number }) => (
@@ -115,7 +124,7 @@ export default function Home() {
   const { addItem, totalItems, openCart } = useCart();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories">("all");
+  const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories" | "bottoms">("all");
   const [searchQuery, setSearchQuery] = useState("");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
@@ -142,6 +151,7 @@ export default function Home() {
     if (activeTab === "bags") return "BAGS";
     if (activeTab === "draws") return "DRAWSTRING BAGS";
     if (activeTab === "underwear") return "UNDERWEAR";
+    if (activeTab === "bottoms") return "BOTTOMS";
     return "ACCESSORIES";
   };
 
@@ -364,10 +374,11 @@ export default function Home() {
                { key: "draws", label: "DRAWSTRING BAGS" },
                { key: "underwear", label: "UNDERWEAR" },
                { key: "accessories", label: "ACCESSORIES" },
+               { key: "bottoms", label: "BOTTOMS" },
              ].map(({ key, label }) => (
                 <button
                    key={key}
-                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories")}
+                   onClick={() => setActiveTab(key as "all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories" | "bottoms")}
                    className={`uppercase pb-4 text-sm font-bold tracking-widest transition-colors whitespace-nowrap flex-shrink-0 ${
                       activeTab === key ? "text-primary border-b-2 border-primary" : "text-muted-foreground hover:text-foreground"
                    }`}
