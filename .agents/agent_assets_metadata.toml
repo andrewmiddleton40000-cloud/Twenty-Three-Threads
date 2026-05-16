@@ -582,6 +582,54 @@ uri = "file://artifacts/twentythree/src/assets/gstring-green-23.png"
 type = "image"
 title = "green gstring 23"
 
+[[generated]]
+id = "gGtsjw066hCMa0jV_P37T"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-charcoal.png"
+type = "image"
+title = "ripped charcoal shorts"
+
+[[generated]]
+id = "P5iHqQTrrV1eR64x_T5Bu"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-olive.png"
+type = "image"
+title = "clean olive cargo shorts"
+
+[[generated]]
+id = "CyAmZkTgdUUtaj1oehji8"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-acid.png"
+type = "image"
+title = "ripped acid wash shorts"
+
+[[generated]]
+id = "VVyaRZXoUAxaps5v8V3JQ"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-black-lime.png"
+type = "image"
+title = "clean black lime shorts"
+
+[[generated]]
+id = "K9h_a0rCTSpmWU8D389xN"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-indigo.png"
+type = "image"
+title = "ripped indigo long pants"
+
+[[generated]]
+id = "AbKTtMb5qI_zI9QjbxrH5"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-wide-black.png"
+type = "image"
+title = "clean wide leg black pants"
+
+[[generated]]
+id = "wOjLsP5oGz-kEweJl4qgf"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-grey-wide.png"
+type = "image"
+title = "ripped grey wide leg pants"
+
+[[generated]]
+id = "5qNZ_TMb__7nEEZhc33H4"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-burgundy-jogger.png"
+type = "image"
+title = "clean burgundy jogger pants"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -959,3 +1007,51 @@ id = "3Q0hmX-bWbY_wiAfCEFPT"
 uri = "file://artifacts/twentythree/src/assets/gstring-green-23.png"
 type = "image"
 title = "05 — Emerald Green · White 23"
+
+[[outputs]]
+id = "U3QuxYkARPqyH1kDz-pDn"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-charcoal.png"
+type = "image"
+title = "Ripped Charcoal Shorts — Dark wash denim, heavy distressing, '23' embroidered patch"
+
+[[outputs]]
+id = "BftTTq1RcMP2UIBffkUHl"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-acid.png"
+type = "image"
+title = "Ripped Acid Wash Shorts — Black acid wash, extreme shredding, spray paint '23' graphic"
+
+[[outputs]]
+id = "hH4cLP6Qx5kLY7bSiq0bN"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-olive.png"
+type = "image"
+title = "Clean Olive Cargo Shorts — 6-pocket, zipper detail, '23' metal buckle"
+
+[[outputs]]
+id = "U-uga6Ceug4xFNoiT1Uk1"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-black-lime.png"
+type = "image"
+title = "Clean Black Lime Shorts — Technical fabric, neon lime side stripe, '23' embroidery"
+
+[[outputs]]
+id = "cN-IRufYEiYofgzDb-1an"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-indigo.png"
+type = "image"
+title = "Ripped Indigo Slim Jeans — Dark indigo denim, knee tears, chain detail, '23' leather patch"
+
+[[outputs]]
+id = "53Zh7BBIceHNqZc2dYBoo"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-grey-wide.png"
+type = "image"
+title = "Ripped Grey Wide Leg — Vintage wash, slashed thighs, paint splatter, '23' stencil"
+
+[[outputs]]
+id = "sIZC18BcIywz16uWyLwKz"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-wide-black.png"
+type = "image"
+title = "Clean Wide Leg Black Pants — Matte black, tone-on-tone '23' jacquard weave, pressed crease"
+
+[[outputs]]
+id = "MAfzuaecEcfNjQrNnBaeG"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-burgundy-jogger.png"
+type = "image"
+title = "Clean Burgundy Jogger — Heavyweight fleece, tapered fit, ribbed cuffs, '23' thigh embroidery"
