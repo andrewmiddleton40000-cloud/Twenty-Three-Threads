@@ -498,6 +498,60 @@ uri = "file://artifacts/twentythree/src/assets/underwear-ladies-white.png"
 type = "image"
 title = "ladies white brief 23"
 
+[[generated]]
+id = "oGl5LN2ZyMVgkvCRqbNar"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-cobalt-trunks.png"
+type = "image"
+title = "men cobalt blue trunks 23"
+
+[[generated]]
+id = "sXZBrETZQ-sFPKGeIQ47i"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-tiger-brief.png"
+type = "image"
+title = "men tiger brief 23"
+
+[[generated]]
+id = "LICj1YAFafubGkLVs_KmX"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-camo-boxer.png"
+type = "image"
+title = "men camo boxer shorts 23"
+
+[[generated]]
+id = "BrpdxIDtw4NY0Cvl4CqY1"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-gold-compression.png"
+type = "image"
+title = "men gold compression shorts 23"
+
+[[generated]]
+id = "0C_LC-JoTyuFiifAC5J06"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-colorblock-brief.png"
+type = "image"
+title = "men colorblock brief 23"
+
+[[generated]]
+id = "Mq4N5K324aQZZqMH7LwIt"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-lace-highwaist.png"
+type = "image"
+title = "ladies lace high waist 23"
+
+[[generated]]
+id = "k_ucy8zNT1QgFTDbKjzLR"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-green-brazilian.png"
+type = "image"
+title = "ladies green brazilian 23"
+
+[[generated]]
+id = "k6i47hzkKhwitHA3NCVLS"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-geo-hipster.png"
+type = "image"
+title = "ladies geometric hipster 23"
+
+[[generated]]
+id = "D2JF5r5UhFDrEF-BqiZH6"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-velvet-cheeky.png"
+type = "image"
+title = "ladies velvet cheeky 23"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -791,3 +845,57 @@ id = "3m8zm0SLafLlO3VYJAlo0"
 uri = "file://artifacts/twentythree/src/assets/underwear-ladies-white.png"
 type = "image"
 title = "Ladies 05 — White Brief · $40"
+
+[[outputs]]
+id = "T6-u93140Elg8wavztuYo"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-cobalt-trunks.png"
+type = "image"
+title = "Men — Cobalt Trunks · $55"
+
+[[outputs]]
+id = "qXluqUbr43jvVfJpGOfAg"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-tiger-brief.png"
+type = "image"
+title = "Men — Tiger Print Brief · $60"
+
+[[outputs]]
+id = "Croy8bIVXgAMMwgHWTSkf"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-camo-boxer.png"
+type = "image"
+title = "Men — Camo Boxer Shorts · $65"
+
+[[outputs]]
+id = "LR3AWoeTlsJKAicUSizi8"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-gold-compression.png"
+type = "image"
+title = "Men — Gold Compression · $75"
+
+[[outputs]]
+id = "PwQrbHi_XNkFz60YzbaDC"
+uri = "file://artifacts/twentythree/src/assets/underwear-men-colorblock-brief.png"
+type = "image"
+title = "Men — Color Block Brief · $55"
+
+[[outputs]]
+id = "GzBJVmTCprMTSJjJHIWpi"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-lace-highwaist.png"
+type = "image"
+title = "Ladies — Lace High-Waist · $55"
+
+[[outputs]]
+id = "VcUIAEBr-phtYo1tyYaVP"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-green-brazilian.png"
+type = "image"
+title = "Ladies — Green Brazilian · $45"
+
+[[outputs]]
+id = "fkOQxGLHIBzb8_cHWuX3a"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-geo-hipster.png"
+type = "image"
+title = "Ladies — Geo Hipster · $50"
+
+[[outputs]]
+id = "mahZLZJLSMnp9mBq5pCLd"
+uri = "file://artifacts/twentythree/src/assets/underwear-ladies-velvet-cheeky.png"
+type = "image"
+title = "Ladies — Velvet Cheeky · $55"

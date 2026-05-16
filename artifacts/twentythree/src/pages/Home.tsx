@@ -88,6 +88,19 @@ import underwearLadiesBlush from "@/assets/underwear-ladies-blush.png";
 import underwearLadiesNavy from "@/assets/underwear-ladies-navy.png";
 import underwearLadiesWhite from "@/assets/underwear-ladies-white.png";
 
+// Underwear — Men Premium
+import underwearMenCobaltTrunks from "@/assets/underwear-men-cobalt-trunks.png";
+import underwearMenTigerBrief from "@/assets/underwear-men-tiger-brief.png";
+import underwearMenCamoBoxer from "@/assets/underwear-men-camo-boxer.png";
+import underwearMenGoldCompression from "@/assets/underwear-men-gold-compression.png";
+import underwearMenColorblockBrief from "@/assets/underwear-men-colorblock-brief.png";
+
+// Underwear — Ladies Premium
+import underwearLadiesLaceHighwaist from "@/assets/underwear-ladies-lace-highwaist.png";
+import underwearLadiesGreenBrazilian from "@/assets/underwear-ladies-green-brazilian.png";
+import underwearLadiesGeoHipster from "@/assets/underwear-ladies-geo-hipster.png";
+import underwearLadiesVelvetCheeky from "@/assets/underwear-ladies-velvet-cheeky.png";
+
 // Accessories
 import acc1 from "@/assets/acc-1.png";
 import acc2 from "@/assets/acc-2.png";
@@ -156,6 +169,15 @@ const PRODUCTS = [
   { id: 63, name: "23 Ladies Blush Brief", price: "$40", img: underwearLadiesBlush, category: "underwear" },
   { id: 64, name: "23 Ladies Navy Gold", price: "$45", img: underwearLadiesNavy, category: "underwear" },
   { id: 65, name: "23 Ladies White Brief", price: "$40", img: underwearLadiesWhite, category: "underwear" },
+  { id: 66, name: "23 Cobalt Trunks", price: "$55", img: underwearMenCobaltTrunks, category: "underwear" },
+  { id: 67, name: "23 Tiger Print Brief", price: "$60", img: underwearMenTigerBrief, category: "underwear" },
+  { id: 68, name: "23 Camo Boxer Shorts", price: "$65", img: underwearMenCamoBoxer, category: "underwear" },
+  { id: 69, name: "23 Gold Compression", price: "$75", img: underwearMenGoldCompression, category: "underwear" },
+  { id: 70, name: "23 Color Block Brief", price: "$55", img: underwearMenColorblockBrief, category: "underwear" },
+  { id: 71, name: "23 Lace High-Waist", price: "$55", img: underwearLadiesLaceHighwaist, category: "underwear" },
+  { id: 72, name: "23 Green Brazilian", price: "$45", img: underwearLadiesGreenBrazilian, category: "underwear" },
+  { id: 73, name: "23 Geo Hipster", price: "$50", img: underwearLadiesGeoHipster, category: "underwear" },
+  { id: 74, name: "23 Velvet Cheeky", price: "$55", img: underwearLadiesVelvetCheeky, category: "underwear" },
   { id: 46, name: "23 Black Cinch", price: "$65", img: drawBlackCinch, category: "draws" },
   { id: 47, name: "23 Green Reflective", price: "$75", img: drawGreenReflective, category: "draws" },
   { id: 48, name: "23 White Bold", price: "$65", img: drawWhiteBold, category: "draws" },
@@ -224,8 +246,8 @@ const COLLECTIONS = [
     id: 8,
     name: "UNDERWEAR",
     img: collection2,
-    subtitle: "10 STYLES — MEN & LADIES",
-    preview: [underwearBlackBoxer, underwearLadiesBlush, underwearNavyBoxer],
+    subtitle: "19 STYLES — MEN & LADIES",
+    preview: [underwearMenTigerBrief, underwearLadiesLaceHighwaist, underwearMenCobaltTrunks],
   },
   {
     id: 5,
