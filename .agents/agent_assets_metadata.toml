@@ -192,6 +192,42 @@ uri = "file://artifacts/twentythree/src/assets/safari-tobacco.png"
 type = "image"
 title = "tobacco brown ivory safari varsity set"
 
+[[generated]]
+id = "c7uvD0zMsRo6iEPtciDFb"
+uri = "file://artifacts/twentythree/src/assets/african-ankara.png"
+type = "image"
+title = "ankara wax print shirt trouser set"
+
+[[generated]]
+id = "2phPWWh6G3R_zFMG-y4q7"
+uri = "file://artifacts/twentythree/src/assets/african-kente.png"
+type = "image"
+title = "kente gold green strip shirt trouser set"
+
+[[generated]]
+id = "RUWnIvhSbjkNlKElypEFU"
+uri = "file://artifacts/twentythree/src/assets/african-bogolan.png"
+type = "image"
+title = "bogolan mud cloth cream brown set"
+
+[[generated]]
+id = "Y_xtUyYmlM4hG3FJT3zPz"
+uri = "file://artifacts/twentythree/src/assets/african-ndebele.png"
+type = "image"
+title = "ndebele geometric colorful shirt trouser set"
+
+[[generated]]
+id = "B6ALO9O-8oxNpSJJB-OTu"
+uri = "file://artifacts/twentythree/src/assets/african-maasai.png"
+type = "image"
+title = "maasai red blue shuka plaid shirt trouser set"
+
+[[generated]]
+id = "6tCLXbd30eirERp5JSJgM"
+uri = "file://artifacts/twentythree/src/assets/african-adire.png"
+type = "image"
+title = "adire indigo tie dye yoruba shirt trouser set"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -299,3 +335,39 @@ id = "bi1t2dezVm-wk2aqeeUVn"
 uri = "file://artifacts/twentythree/src/assets/safari-tobacco.png"
 type = "image"
 title = "Safari 06 — Tobacco & Ivory Varsity"
+
+[[outputs]]
+id = "-LpT-kp1xH1Sx0QfyeyIa"
+uri = "file://artifacts/twentythree/src/assets/african-ankara.png"
+type = "image"
+title = "01 — Ankara Wax Print (Blue, Gold & Burnt Orange)"
+
+[[outputs]]
+id = "nXhPwvC8v510qcfw2UlUQ"
+uri = "file://artifacts/twentythree/src/assets/african-kente.png"
+type = "image"
+title = "02 — Kente Strip (Gold, Green & Red)"
+
+[[outputs]]
+id = "X9LRp2tXUqGm4PHvQNF5A"
+uri = "file://artifacts/twentythree/src/assets/african-bogolan.png"
+type = "image"
+title = "03 — Bogolan Mud Cloth (Cream & Brown)"
+
+[[outputs]]
+id = "BjtyFe59jMtYbXTLpne1D"
+uri = "file://artifacts/twentythree/src/assets/african-ndebele.png"
+type = "image"
+title = "04 — Ndebele Geometric (White & Vivid Blocks)"
+
+[[outputs]]
+id = "9Fd-m38PWMtTMo8coBN7i"
+uri = "file://artifacts/twentythree/src/assets/african-maasai.png"
+type = "image"
+title = "05 — Maasai Shuka Plaid (Red & Royal Blue)"
+
+[[outputs]]
+id = "VQd0plgYadNx0Q6OG_MLU"
+uri = "file://artifacts/twentythree/src/assets/african-adire.png"
+type = "image"
+title = "06 — Adire Indigo Tie-Dye (Deep Indigo & White)"
