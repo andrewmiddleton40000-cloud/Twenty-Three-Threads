@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "I7HbL14tLbEmiN4sPeprP"
@@ -84,3 +83,75 @@ id = "g9M_x51PBuOub4uwKsbTd"
 uri = "file://artifacts/twentythree/src/assets/acc-5.png"
 type = "image"
 title = "Black crossbody bag 23"
+
+[[generated]]
+id = "AwlIpx57wiPzMtvpCGsP7"
+uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
+type = "image"
+title = "black hoodie 23"
+
+[[generated]]
+id = "vn8XrIQh75V4epQHn3SWq"
+uri = "file://artifacts/twentythree/src/assets/design-tee-white.png"
+type = "image"
+title = "white tee 23"
+
+[[generated]]
+id = "JiOVJMLrjuP42umYQ9YG4"
+uri = "file://artifacts/twentythree/src/assets/design-jacket-black.png"
+type = "image"
+title = "black track jacket 23"
+
+[[generated]]
+id = "Ab4RiCXj0-GewyJrJ9lqx"
+uri = "file://artifacts/twentythree/src/assets/design-hoodie-cream.png"
+type = "image"
+title = "cream vintage hoodie 23"
+
+[[generated]]
+id = "-fOgIqzjEo3784dROkdyX"
+uri = "file://artifacts/twentythree/src/assets/design-shorts-black.png"
+type = "image"
+title = "black athletic shorts 23"
+
+[[generated]]
+id = "xXso41KruD60NYPlBCkc-"
+uri = "file://artifacts/twentythree/src/assets/design-crewneck-grey.png"
+type = "image"
+title = "grey crewneck 23"
+
+[[outputs]]
+id = "NfdPL6d1QVM9n2znaq5lZ"
+uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
+type = "image"
+title = "Signature Hoodie — Black"
+
+[[outputs]]
+id = "HgNyJ8-2x6wisCt5dRfHB"
+uri = "file://artifacts/twentythree/src/assets/design-tee-white.png"
+type = "image"
+title = "Core Tee — White"
+
+[[outputs]]
+id = "8abEL9LwEZFJpJmqhWudU"
+uri = "file://artifacts/twentythree/src/assets/design-jacket-black.png"
+type = "image"
+title = "Track Jacket — Black / Lime"
+
+[[outputs]]
+id = "L5X2k9I4Mbnxo64ww_NWx"
+uri = "file://artifacts/twentythree/src/assets/design-hoodie-cream.png"
+type = "image"
+title = "Vintage Hoodie — Cream / Burgundy"
+
+[[outputs]]
+id = "PLc22DIhqg4em6mZDqMK9"
+uri = "file://artifacts/twentythree/src/assets/design-shorts-black.png"
+type = "image"
+title = "Athletic Shorts — Black"
+
+[[outputs]]
+id = "6gU7qsyFrLL6QWlMyjX9s"
+uri = "file://artifacts/twentythree/src/assets/design-crewneck-grey.png"
+type = "image"
+title = "Crewneck — Charcoal Grey"
