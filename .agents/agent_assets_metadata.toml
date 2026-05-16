@@ -552,6 +552,36 @@ uri = "file://artifacts/twentythree/src/assets/underwear-ladies-velvet-cheeky.pn
 type = "image"
 title = "ladies velvet cheeky 23"
 
+[[generated]]
+id = "xN32iklxCTej701T2BRgy"
+uri = "file://artifacts/twentythree/src/assets/gstring-black-23.png"
+type = "image"
+title = "black gstring 23"
+
+[[generated]]
+id = "cgI290SzN8XDFIUGnlQQh"
+uri = "file://artifacts/twentythree/src/assets/gstring-white-23.png"
+type = "image"
+title = "white gstring 23"
+
+[[generated]]
+id = "-wqFh_1r8aQuYHArcuyVO"
+uri = "file://artifacts/twentythree/src/assets/gstring-burgundy-23.png"
+type = "image"
+title = "burgundy gstring 23"
+
+[[generated]]
+id = "M_80wtVklD_qipPi64N0q"
+uri = "file://artifacts/twentythree/src/assets/gstring-nude-23.png"
+type = "image"
+title = "nude gstring 23"
+
+[[generated]]
+id = "Xy19MhXwqcwvDQ-DZuaSY"
+uri = "file://artifacts/twentythree/src/assets/gstring-green-23.png"
+type = "image"
+title = "green gstring 23"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -899,3 +929,33 @@ id = "mahZLZJLSMnp9mBq5pCLd"
 uri = "file://artifacts/twentythree/src/assets/underwear-ladies-velvet-cheeky.png"
 type = "image"
 title = "Ladies — Velvet Cheeky · $55"
+
+[[outputs]]
+id = "oNXe4BpRdOW3gKrriAp3C"
+uri = "file://artifacts/twentythree/src/assets/gstring-black-23.png"
+type = "image"
+title = "01 — Black · Bold White 23"
+
+[[outputs]]
+id = "rDA1gGZ7PlAkqHv157u0Z"
+uri = "file://artifacts/twentythree/src/assets/gstring-white-23.png"
+type = "image"
+title = "02 — White · Bold Black 23"
+
+[[outputs]]
+id = "Jqnwl2b2-qhEpZ2ODhnaI"
+uri = "file://artifacts/twentythree/src/assets/gstring-burgundy-23.png"
+type = "image"
+title = "03 — Burgundy · Gold 23"
+
+[[outputs]]
+id = "RZXEv8iO6Ow9z2_Ffl9Ny"
+uri = "file://artifacts/twentythree/src/assets/gstring-nude-23.png"
+type = "image"
+title = "04 — Nude · Black 23"
+
+[[outputs]]
+id = "3Q0hmX-bWbY_wiAfCEFPT"
+uri = "file://artifacts/twentythree/src/assets/gstring-green-23.png"
+type = "image"
+title = "05 — Emerald Green · White 23"
