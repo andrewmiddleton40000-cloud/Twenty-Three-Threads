@@ -630,6 +630,66 @@ uri = "file://artifacts/twentythree/src/assets/longs-clean-burgundy-jogger.png"
 type = "image"
 title = "clean burgundy jogger pants"
 
+[[generated]]
+id = "3NLlBzOn6i9ZU1dLhk7nW"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-bleached-white.png"
+type = "image"
+title = "ripped bleached white shorts"
+
+[[generated]]
+id = "myseWNqq7k7BpOgysizNY"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-biker-black-gold.png"
+type = "image"
+title = "ripped biker black gold shorts"
+
+[[generated]]
+id = "WM9KU7_YLhagqDloKFkAR"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-linen-sand.png"
+type = "image"
+title = "clean linen sand shorts"
+
+[[generated]]
+id = "TNznxE7Aq-gEn5cz-RZ4F"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-camo-military.png"
+type = "image"
+title = "clean camo military shorts"
+
+[[generated]]
+id = "Bk4lJtd3cTzqAI0sPgCNt"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-black-skinny.png"
+type = "image"
+title = "ripped black skinny jeans"
+
+[[generated]]
+id = "1ZLtxyuegowSnvjBBulM6"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-flare-blue.png"
+type = "image"
+title = "ripped flare blue jeans"
+
+[[generated]]
+id = "hHL47m9IkFxR1LI46J9tH"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-track-cobalt.png"
+type = "image"
+title = "clean cobalt track pants"
+
+[[generated]]
+id = "xaDu3HYPZGihVmB1VyqWb"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-tailored-green.png"
+type = "image"
+title = "clean tailored forest green pants"
+
+[[generated]]
+id = "fA0d-8yUcJlPa2uuQOpH3"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-rust-asymmetric.png"
+type = "image"
+title = "ripped rust asymmetric shorts"
+
+[[generated]]
+id = "sYdTOJe15U8SrvBtUhhoY"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-parachute-silver.png"
+type = "image"
+title = "clean silver parachute cargo pants"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
@@ -1055,3 +1115,63 @@ id = "MAfzuaecEcfNjQrNnBaeG"
 uri = "file://artifacts/twentythree/src/assets/longs-clean-burgundy-jogger.png"
 type = "image"
 title = "Clean Burgundy Jogger — Heavyweight fleece, tapered fit, ribbed cuffs, '23' thigh embroidery"
+
+[[outputs]]
+id = "PXP9fT2X2SQrv9vtBjwuM"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-bleached-white.png"
+type = "image"
+title = "Ripped Bleached White Shorts — Double knee tears, '23' stencil in black ink"
+
+[[outputs]]
+id = "1PvrahxGVMm_Jx7bSt2dX"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-biker-black-gold.png"
+type = "image"
+title = "Ripped Biker Shorts Black & Gold — Coated denim, slash tears, gold chain belt & rivets"
+
+[[outputs]]
+id = "jNzIhhoKgm8DdkBbhEViZ"
+uri = "file://artifacts/twentythree/src/assets/shorts-ripped-rust-asymmetric.png"
+type = "image"
+title = "Ripped Rust Asymmetric Shorts — Orange-tinted denim, asymmetric hem, hand-painted '23'"
+
+[[outputs]]
+id = "WtXXWZLil-gCbsfJwuqoG"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-linen-sand.png"
+type = "image"
+title = "Clean Linen Sand Shorts — Wide leg, tonal '23' stripe, tortoise shell drawstring"
+
+[[outputs]]
+id = "APtARnE3HN9GjG8frunu0"
+uri = "file://artifacts/twentythree/src/assets/shorts-clean-camo-military.png"
+type = "image"
+title = "Clean Camo Military Shorts — Forest green camo, baggy fit, utility pockets, '23' embroidery"
+
+[[outputs]]
+id = "V773plnYaDtGxxYtMr0Kn"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-black-skinny.png"
+type = "image"
+title = "Ripped Black Skinny Jeans — Double knee rips, paint streaks, silver chain, '23' waistband"
+
+[[outputs]]
+id = "3j9v-WEJRAAt6MhveFeMZ"
+uri = "file://artifacts/twentythree/src/assets/longs-ripped-flare-blue.png"
+type = "image"
+title = "Ripped Flare Blue Jeans — 70s wide flare, knee distressing, frayed bell hem, vintage '23' patch"
+
+[[outputs]]
+id = "T75kNVPCe1jV6OODRe2oL"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-track-cobalt.png"
+type = "image"
+title = "Clean Cobalt Track Pants — Electric blue, bold '23' down right leg, zippered ankles"
+
+[[outputs]]
+id = "G0yW8ih-q5cOeBBlBFQPx"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-tailored-green.png"
+type = "image"
+title = "Clean Tailored Forest Green — Slim straight, tonal pleat, leather '23' tab, gold zipper"
+
+[[outputs]]
+id = "1JTwGnYKPGMG_6fWMDac_"
+uri = "file://artifacts/twentythree/src/assets/longs-clean-parachute-silver.png"
+type = "image"
+title = "Clean Silver Parachute Cargo — Nylon, zippered thigh pockets, ankle straps, reflective '23'"
