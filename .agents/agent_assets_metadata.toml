@@ -348,6 +348,66 @@ uri = "file://artifacts/twentythree/src/assets/tee-plum-foil.png"
 type = "image"
 title = "plum gold foil 23 tee"
 
+[[generated]]
+id = "Q4r9WcVWzQNnmeCuIBfH0"
+uri = "file://attached_assets/preview-bag-1.png"
+type = "image"
+title = "black duffle 23"
+
+[[generated]]
+id = "WMvYuzk2GlibWG7eTcQ1R"
+uri = "file://attached_assets/preview-bag-2.png"
+type = "image"
+title = "tan leather tote 23"
+
+[[generated]]
+id = "6posaEa5v4KwXJBor5G39"
+uri = "file://attached_assets/preview-bag-3.png"
+type = "image"
+title = "black backpack 23"
+
+[[generated]]
+id = "aC4D-OA2cxbk8JCLnZHpk"
+uri = "file://attached_assets/preview-bag-4.png"
+type = "image"
+title = "olive gold sling 23"
+
+[[generated]]
+id = "pj9T92DmUW7LljSYb3EnK"
+uri = "file://attached_assets/preview-bag-5.png"
+type = "image"
+title = "burgundy canvas duffel 23"
+
+[[generated]]
+id = "BsGYqfsjQb180UqgIhbWT"
+uri = "file://attached_assets/preview-draw-1.png"
+type = "image"
+title = "black drawstring 23"
+
+[[generated]]
+id = "D3otbFm11obgijvJMRxtN"
+uri = "file://attached_assets/preview-draw-2.png"
+type = "image"
+title = "green reflective drawstring 23"
+
+[[generated]]
+id = "4xPSx-5gkFENVqAcUMCvD"
+uri = "file://attached_assets/preview-draw-3.png"
+type = "image"
+title = "white bold drawstring 23"
+
+[[generated]]
+id = "TV6UyeoxRykbxWx_1R3Bi"
+uri = "file://attached_assets/preview-draw-4.png"
+type = "image"
+title = "navy gold drawstring 23"
+
+[[generated]]
+id = "8z6twpFe8U3FI2VeuST2K"
+uri = "file://attached_assets/preview-draw-5.png"
+type = "image"
+title = "sand leather drawstring 23"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
