@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, useScroll, useTransform, AnimatePresence } from "framer-motion";
-import { ShoppingCart, Menu, X, ArrowRight, Instagram, Twitter, Plus } from "lucide-react";
+import { ShoppingCart, Menu, X, ArrowRight, Instagram, Twitter, Plus, Search } from "lucide-react";
 import { useCart } from "@/context/CartContext";
 import CartDrawer from "@/components/CartDrawer";
 import { SiTiktok } from "react-icons/si";
@@ -116,6 +116,7 @@ export default function Home() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeTab, setActiveTab] = useState<"all" | "apparel" | "tees" | "sets" | "safari" | "africa" | "bags" | "draws" | "underwear" | "accessories">("all");
+  const [searchQuery, setSearchQuery] = useState("");
   const { scrollYProgress } = useScroll();
   const heroY = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
 
@@ -125,7 +126,11 @@ export default function Home() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const filteredProducts = PRODUCTS.filter(p => activeTab === "all" || p.category === activeTab);
+  const filteredProducts = PRODUCTS.filter(p => {
+    const matchesTab = activeTab === "all" || p.category === activeTab;
+    const matchesSearch = searchQuery.trim() === "" || p.name.toLowerCase().includes(searchQuery.toLowerCase()) || p.category.toLowerCase().includes(searchQuery.toLowerCase());
+    return matchesTab && matchesSearch;
+  });
 
   const getSectionTitle = () => {
     if (activeTab === "all") return "FULL COLLECTION";
@@ -304,6 +309,47 @@ export default function Home() {
                 VIEW {activeTab === "all" ? "ALL" : activeTab} <ArrowRight size={16} />
               </a>
             </FadeIn>
+          </div>
+
+          {/* Search bar */}
+          <div className="mb-8">
+            <div className="relative max-w-md">
+              <Search size={16} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground pointer-events-none" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search products..."
+                className="w-full bg-card border border-border text-foreground placeholder:text-muted-foreground text-sm tracking-wide pl-11 pr-10 py-3 focus:outline-none focus:border-primary transition-colors"
+              />
+              <AnimatePresence>
+                {searchQuery && (
+                  <motion.button
+                    initial={{ opacity: 0, scale: 0.8 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.8 }}
+                    onClick={() => setSearchQuery("")}
+                    className="absolute right-4 top-1/2 -translate-y-1/2 text-muted-foreground hover:text-foreground transition-colors"
+                  >
+                    <X size={14} />
+                  </motion.button>
+                )}
+              </AnimatePresence>
+            </div>
+            <AnimatePresence>
+              {searchQuery && (
+                <motion.p
+                  initial={{ opacity: 0, y: -4 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  exit={{ opacity: 0, y: -4 }}
+                  className="text-xs text-muted-foreground tracking-widest mt-2"
+                >
+                  {filteredProducts.length === 0
+                    ? "No products found"
+                    : `${filteredProducts.length} result${filteredProducts.length !== 1 ? "s" : ""} for "${searchQuery}"`}
+                </motion.p>
+              )}
+            </AnimatePresence>
           </div>
 
           <div className="flex items-center gap-8 mb-12 border-b border-border/50 overflow-x-auto scrollbar-none">
