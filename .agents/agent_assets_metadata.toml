@@ -288,6 +288,66 @@ uri = "file://artifacts/twentythree/src/assets/tee-lavender.png"
 type = "image"
 title = "lavender purple tee"
 
+[[generated]]
+id = "EyhEHo1dk4Gy4Ys90kq4h"
+uri = "file://artifacts/twentythree/src/assets/tee-black-lightning.png"
+type = "image"
+title = "black lightning 23 tee"
+
+[[generated]]
+id = "WYZOC-Siaw_iiN_-_QrwD"
+uri = "file://artifacts/twentythree/src/assets/tee-white-stripe.png"
+type = "image"
+title = "white stripe 23 tee"
+
+[[generated]]
+id = "v7AUgP8IdYgKP18yCnjhV"
+uri = "file://artifacts/twentythree/src/assets/tee-green-sleeve.png"
+type = "image"
+title = "green sleeve print 23 tee"
+
+[[generated]]
+id = "MVGxAvttt4Nk1o2aiH5MB"
+uri = "file://artifacts/twentythree/src/assets/tee-burgundy-bold.png"
+type = "image"
+title = "burgundy bold 23 tee"
+
+[[generated]]
+id = "Xsb6yYMsPYIbDsKkBKDt2"
+uri = "file://artifacts/twentythree/src/assets/tee-sand-panel.png"
+type = "image"
+title = "sand panel 23 tee"
+
+[[generated]]
+id = "HMIY1L9VfZSTJMDNbUB-B"
+uri = "file://artifacts/twentythree/src/assets/tee-navy-gold.png"
+type = "image"
+title = "navy gold tape 23 tee"
+
+[[generated]]
+id = "kGUFnTiQSz2pg_SxPNjCL"
+uri = "file://artifacts/twentythree/src/assets/tee-rust-varsity.png"
+type = "image"
+title = "rust varsity 23 tee"
+
+[[generated]]
+id = "Qea0YWltfxe6ycG7uhvGg"
+uri = "file://artifacts/twentythree/src/assets/tee-charcoal-oversized.png"
+type = "image"
+title = "charcoal oversized 23 tee"
+
+[[generated]]
+id = "r_0_ZkzXxyyOk6u8Zj0X_"
+uri = "file://artifacts/twentythree/src/assets/tee-cobalt-racer.png"
+type = "image"
+title = "cobalt racer 23 tee"
+
+[[generated]]
+id = "m3_2sM_z1q4U-zz9NxOB-"
+uri = "file://artifacts/twentythree/src/assets/tee-plum-foil.png"
+type = "image"
+title = "plum gold foil 23 tee"
+
 [[outputs]]
 id = "NfdPL6d1QVM9n2znaq5lZ"
 uri = "file://artifacts/twentythree/src/assets/design-hoodie-black.png"
